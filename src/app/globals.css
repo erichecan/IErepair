@@ -769,3 +769,131 @@ body {
 .fonfix-home-shop-grid b,.fonfix-home-shop-grid i { margin:10px 12px 0; }
 .fonfix-home-shop-grid i { margin-bottom:12px; color:#078b45; font-size:12px; font-style:normal; }
 @media (max-width:760px) { .fonfix-product-page,.fonfix-collection-page { padding:22px 18px 46px; } .fonfix-product-layout { grid-template-columns:1fr; gap:24px; } .fonfix-product-visual { min-height:340px; } .fonfix-model-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px; } .fonfix-model-image { height:150px; } .fonfix-model-image b { min-height:105px; width:70px; } .fonfix-brand-tiles { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; } .fonfix-brand-tiles>a { min-height:170px; padding:11px; } .fonfix-location-detail { grid-template-columns:1fr; padding:14px; } .fonfix-location-detail img { height:220px; } .fonfix-impact-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .fonfix-locations-page { padding:36px 18px 50px; } .fonfix-location-grid { grid-template-columns:1fr; } .fonfix-home-hero { grid-template-columns:1fr; padding:38px 20px 25px; } .fonfix-home-hero h1 { font-size:48px; } .fonfix-home-art { min-height:250px; } .fonfix-home-phone { width:160px; height:220px; } .fonfix-home-device-grid,.fonfix-home-repair-grid,.fonfix-home-shop-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; } .fonfix-home-devices,.fonfix-home-repairs,.fonfix-home-locations { padding:36px 18px; } .fonfix-home-section-heading h2,.fonfix-home-options h2 { font-size:25px; } .fonfix-home-options { grid-template-columns:1fr; margin:20px 18px; padding:22px; } .fonfix-repair-cart-layout { grid-template-columns:1fr; gap:18px; } .fonfix-cart-repair-item { grid-template-columns:64px 1fr; gap:11px; padding:14px; } .fonfix-cart-thumb { width:64px; height:64px; } .fonfix-cart-repair-item>b { grid-column:2; } .fonfix-cart-mode-grid { grid-template-columns:1fr; } .fonfix-cart-mode-grid button { min-height:90px; } .fonfix-cart-store-grid { grid-template-columns:1fr; } .fonfix-cart-contact-grid { grid-template-columns:1fr; } .fonfix-cart-contact-grid .repair-flow-label:last-child { grid-column:auto; } .fonfix-cart-actions { flex-direction:column-reverse; } .fonfix-cart-actions>a,.fonfix-cart-actions>button { width:100%; box-sizing:border-box; } }
+
+/* Repairs landing page, aligned to the supplied Fonfix reference. */
+.fonfix-wordmark img { display:block; width:130px; height:auto; }
+.fonfix-repairs-landing { color:#101828; background:#fff; }
+.repairs-offer { min-height:84px; display:flex; align-items:center; background:#effbf5; border-bottom:1px solid #dcefe4; }
+.repairs-offer-inner { width:min(1135px,calc(100% - 48px)); min-height:84px; margin:auto; display:flex; align-items:center; gap:16px; }
+.repairs-offer-badge { display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto; min-height:33px; padding:0 15px; border-radius:999px; background:#00c853; color:#101828; font-size:11px; font-weight:800; letter-spacing:.04em; }
+.repairs-offer-copy { flex:1; }
+.repairs-offer-copy h2 { margin:0; font-size:21px; line-height:1.3; letter-spacing:-.02em; }
+.repairs-offer-copy h2 strong { color:#00aa4b; }
+.repairs-offer-copy p { margin:3px 0 0; color:#667085; font-size:14px; }
+.repairs-offer-inner>a,.repairs-hero-actions a,.repairs-location-body>a,.repairs-warranty-inner>div>a { display:inline-flex; align-items:center; justify-content:center; gap:12px; min-height:46px; padding:0 22px; border:0; border-radius:999px; color:#fff; background:#00c853; font-size:14px; font-weight:700; text-decoration:none; white-space:nowrap; }
+.repairs-hero { position:relative; isolation:isolate; overflow:hidden; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr); align-items:center; gap:12px; min-height:540px; padding:45px max(24px,calc((100vw - 1234px)/2)); background:#f1f3f5; }
+.repairs-hero:before,.repairs-hero:after { position:absolute; z-index:-1; content:""; width:340px; aspect-ratio:1; border-radius:50%; background:#e9ecef; }
+.repairs-hero:before { left:-120px; top:-90px; }
+.repairs-hero:after { right:18%; bottom:-260px; }
+.repairs-hero-copy { position:relative; z-index:1; }
+.repairs-hero-copy>.repair-eyebrow,.repairs-section-heading .repair-eyebrow,.repairs-warranty .repair-eyebrow { color:#00bb50; font-size:12px; letter-spacing:.14em; }
+.repairs-hero h1 { margin:16px 0 20px; color:#111827; font-size:clamp(48px,5vw,64px); font-weight:800; line-height:1.02; letter-spacing:-.055em; }
+.repairs-hero h1 span,.repairs-section-heading h2 span,.repairs-warranty h2 span { color:#00c853; }
+.repairs-hero-copy>p { max-width:550px; margin:0; color:#667085; font-size:20px; line-height:1.5; }
+.repairs-hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin:27px 0 22px; }
+.repairs-hero-actions a { min-height:52px; padding:0 22px; }
+.repairs-hero-actions a.dark { background:#101828; }
+.repairs-hero-points { display:flex; flex-wrap:wrap; gap:21px; color:#667085; font-size:13px; }
+.repairs-hero-points span:before { content:"✓"; display:inline-grid; place-items:center; width:18px; height:18px; margin-right:8px; border-radius:50%; color:#fff; background:#00c853; font-size:11px; font-weight:800; }
+.repairs-hero-art { display:flex; align-items:center; justify-content:flex-end; min-width:0; }
+.repairs-hero-art img { display:block; width:min(100%,670px); height:430px; object-fit:cover; object-position:center 10%; mix-blend-mode:multiply; }
+.repairs-trust { width:min(1135px,calc(100% - 48px)); min-height:202px; margin:auto; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); align-items:center; border-bottom:1px solid #e7e9ec; }
+.repairs-trust article { min-height:112px; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:8px 18px; text-align:center; }
+.repairs-trust article+article { border-left:1px solid #d9dee5; }
+.repairs-trust svg { width:44px; height:44px; margin-bottom:9px; fill:none; stroke:#00c853; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.repairs-trust h2 { margin:0; font-size:16px; line-height:1.35; }
+.repairs-trust p { max-width:240px; margin:5px 0 0; color:#667085; font-size:13px; line-height:1.45; }
+.repairs-rating-icon { display:flex; align-items:center; gap:10px; height:44px; margin-bottom:9px; color:#00c853; font-size:28px; }
+.repairs-rating-icon b { font-size:30px; }
+.repairs-devices,.repairs-locations { width:min(1135px,calc(100% - 48px)); margin:auto; }
+.repairs-devices { padding:51px 0 75px; }
+.repairs-section-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:25px; margin:0 0 26px; }
+.repairs-section-heading h2 { margin:8px 0 0; color:#111827; font-size:clamp(38px,4vw,50px); font-weight:800; line-height:1.08; letter-spacing:-.05em; }
+.repairs-section-heading p { margin:8px 0 0; color:#667085; font-size:17px; }
+.repairs-section-heading>a { display:inline-flex; align-items:center; gap:12px; margin-bottom:9px; color:#111827; font-size:14px; font-weight:700; text-decoration:none; white-space:nowrap; }
+.repairs-device-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; }
+.repairs-device-grid article { display:flex; flex-direction:column; align-items:center; text-align:center; }
+.repairs-device-image { width:100%; aspect-ratio:1/1; display:grid; place-items:center; background:#f4f4f6; }
+.repairs-device-image img { display:block; width:100%; height:100%; padding:19px; object-fit:contain; }
+.repairs-device-grid h3 { margin:17px 0 12px; color:#171d2d; font-size:30px; font-weight:500; line-height:1.2; }
+.repairs-pill-link { display:inline-flex; align-items:center; min-height:37px; padding:0 18px; border-radius:999px; color:#101828; background:#00c853; font-size:14px; text-decoration:none; }
+.repairs-locations { padding:0 0 75px; }
+.repairs-locations .repairs-section-heading { align-items:flex-end; margin-bottom:28px; }
+.repairs-locations .repairs-section-heading h2 { font-size:clamp(38px,4vw,50px); }
+.repairs-location-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; }
+.repairs-location-grid article { overflow:hidden; border:1px solid #e2e6eb; border-radius:16px; background:#fff; box-shadow:0 5px 16px #1018280a; }
+.repairs-location-grid article>img,.repairs-location-placeholder { display:grid; width:100%; height:160px; object-fit:cover; background:#f2f4f7; }
+.repairs-location-placeholder { place-items:center; color:#00aa4b; font-size:18px; font-weight:900; }
+.repairs-location-body { padding:17px 18px 19px; }
+.repairs-location-body h3 { display:flex; align-items:center; gap:10px; margin:0; font-size:20px; line-height:1.3; }
+.repairs-location-body h3 span { color:#00c853; font-size:18px; }
+.repairs-location-body p { min-height:46px; margin:7px 0 13px; color:#667085; font-size:13px; line-height:1.5; }
+.repairs-location-body>a { width:100%; min-height:48px; padding:0 14px; }
+.repairs-location-body>a b { margin-left:auto; }
+.repairs-warranty { background:#f0fbf5; border-top:1px solid #e1f1e8; }
+.repairs-warranty-inner { width:min(1135px,calc(100% - 48px)); min-height:470px; margin:auto; display:grid; grid-template-columns:350px minmax(0,1fr); align-items:center; gap:48px; padding:55px 0; }
+.repairs-warranty-mark { display:grid; place-items:center; width:190px; height:190px; justify-self:center; border:1px solid #d9f4e4; border-radius:50%; background:white; }
+.repairs-warranty-mark svg { width:72px; height:84px; fill:none; stroke:#00c853; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; }
+.repairs-warranty h2 { margin:8px 0 14px; color:#111827; font-size:clamp(34px,4vw,50px); font-weight:800; line-height:1.08; letter-spacing:-.05em; }
+.repairs-warranty-inner>div>p { margin:0 0 22px; color:#667085; font-size:16px; line-height:1.65; }
+.repairs-warranty-inner>div>p b { color:#101828; }
+.repairs-warranty-inner>div>a { min-height:48px; padding:0 27px; }
+.repairs-warranty-inner ul { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin:24px 0 14px; padding:0; list-style:none; }
+.repairs-warranty-inner li { color:#667085; font-size:12px; line-height:1.45; }
+.repairs-warranty-inner li:before { content:"✓"; display:inline-grid; place-items:center; width:22px; height:22px; margin-right:8px; border-radius:50%; color:#fff; background:#00c853; font-size:12px; font-weight:800; vertical-align:middle; }
+.repairs-warranty-inner>div>small { color:#98a2b3; font-size:11px; }
+@media (max-width:900px) {
+  .repairs-hero { grid-template-columns:1fr 1fr; min-height:480px; }
+  .repairs-hero h1 { font-size:clamp(42px,5vw,56px); }
+  .repairs-hero-copy>p { font-size:17px; }
+  .repairs-location-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .repairs-warranty-inner { grid-template-columns:230px minmax(0,1fr); gap:25px; }
+  .repairs-warranty-inner ul { grid-template-columns:1fr; gap:8px; }
+}
+@media (max-width:680px) {
+  .fonfix-header .fonfix-wordmark img { width:112px; }
+  .repairs-offer-inner { width:calc(100% - 32px); min-height:76px; gap:10px; }
+  .repairs-offer-badge { min-height:28px; padding:0 10px; font-size:9px; }
+  .repairs-offer-copy h2 { font-size:15px; }
+  .repairs-offer-copy p { font-size:11px; }
+  .repairs-offer-inner>a { min-height:39px; padding:0 12px; gap:5px; font-size:11px; }
+  .repairs-hero { grid-template-columns:1fr; gap:0; min-height:0; padding:48px 20px 20px; }
+  .repairs-hero h1 { margin:13px 0; font-size:43px; }
+  .repairs-hero-copy>p { font-size:16px; }
+  .repairs-hero-actions { gap:8px; margin:20px 0 16px; }
+  .repairs-hero-actions a { min-height:46px; padding:0 15px; font-size:12px; }
+  .repairs-hero-points { gap:11px; font-size:11px; }
+  .repairs-hero-points span:before { width:16px; height:16px; margin-right:5px; }
+  .repairs-hero-art { justify-content:center; height:260px; }
+  .repairs-hero-art img { width:100%; height:260px; object-position:center 10%; }
+  .repairs-trust { width:calc(100% - 32px); grid-template-columns:repeat(2,minmax(0,1fr)); padding:18px 0; }
+  .repairs-trust article { min-height:135px; padding:10px; }
+  .repairs-trust article+article { border-left:0; }
+  .repairs-trust article:nth-child(even) { border-left:1px solid #d9dee5; }
+  .repairs-trust article:nth-child(n+3) { border-top:1px solid #d9dee5; }
+  .repairs-trust h2 { font-size:13px; }
+  .repairs-trust p { font-size:11px; }
+  .repairs-devices,.repairs-locations { width:calc(100% - 32px); }
+  .repairs-devices { padding:40px 0 50px; }
+  .repairs-section-heading,.repairs-locations .repairs-section-heading { align-items:flex-start; flex-direction:column; gap:10px; margin-bottom:20px; }
+  .repairs-section-heading h2,.repairs-locations .repairs-section-heading h2 { font-size:36px; }
+  .repairs-section-heading p { font-size:14px; }
+  .repairs-section-heading>a { margin:0; }
+  .repairs-device-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 12px; }
+  .repairs-device-image img { padding:10px; }
+  .repairs-device-grid h3 { margin:11px 0 8px; font-size:22px; }
+  .repairs-pill-link { min-height:33px; font-size:12px; }
+  .repairs-locations { padding-bottom:48px; }
+  .repairs-location-grid { grid-template-columns:1fr; gap:13px; }
+  .repairs-location-grid article { display:grid; grid-template-columns:115px minmax(0,1fr); }
+  .repairs-location-grid article>img,.repairs-location-placeholder { height:100%; min-height:170px; }
+  .repairs-location-body { padding:13px; }
+  .repairs-location-body h3 { font-size:17px; }
+  .repairs-location-body p { min-height:0; font-size:12px; }
+  .repairs-location-body>a { min-height:40px; font-size:12px; }
+  .repairs-warranty-inner { width:calc(100% - 36px); grid-template-columns:1fr; gap:20px; padding:40px 0; }
+  .repairs-warranty-mark { width:120px; height:120px; }
+  .repairs-warranty-mark svg { width:52px; height:62px; }
+  .repairs-warranty h2 { font-size:35px; }
+  .repairs-warranty-inner>div>p { font-size:14px; }
+}
