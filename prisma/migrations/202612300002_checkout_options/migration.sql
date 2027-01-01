@@ -1,0 +1,1 @@
+ALTER TABLE "ShopOrder" ADD COLUMN "method" TEXT NOT NULL DEFAULT 'collect', ADD COLUMN "benefit" TEXT, ADD COLUMN "discountCents" INTEGER NOT NULL DEFAULT 0;

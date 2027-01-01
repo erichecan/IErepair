@@ -28,9 +28,10 @@
 
   --color-success: #428445;
   --color-warning: #e0b252;
-  --color-error: #EB001B;
+  --color-error: #eb001b;
 
-  --font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-family:
+    "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 @theme inline {
@@ -75,7 +76,9 @@ body {
   font-family: var(--font-family);
   border: none;
   cursor: pointer;
-  transition: background 0.2s, color 0.2s;
+  transition:
+    background 0.2s,
+    color 0.2s;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -99,7 +102,9 @@ body {
   font-family: var(--font-family);
   border: 1.5px solid var(--color-text-primary);
   cursor: pointer;
-  transition: background 0.2s, color 0.2s;
+  transition:
+    background 0.2s,
+    color 0.2s;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -121,9 +126,11 @@ body {
   font-size: 15px;
   font-weight: 600;
   font-family: var(--font-family);
-  border: 1.5px solid rgba(255,255,255,0.6);
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
   cursor: pointer;
-  transition: background 0.2s, color 0.2s;
+  transition:
+    background 0.2s,
+    color 0.2s;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -132,3 +139,633 @@ body {
   background: #ffffff;
   color: var(--color-header-bg);
 }
+
+.local-shop {
+  max-width: 1120px;
+  margin: auto;
+  padding: 24px clamp(18px, 4vw, 54px) 64px;
+  color: #163b36;
+}
+.local-shop nav {
+  display: flex;
+  gap: clamp(12px, 3vw, 36px);
+  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #dedfd5;
+  padding-bottom: 18px;
+}
+.local-shop nav strong {
+  font-size: 24px;
+  margin-right: auto;
+}
+.local-shop h1 {
+  font-size: clamp(32px, 5vw, 64px);
+  line-height: 1.07;
+  letter-spacing: -0.045em;
+  margin: 22px 0;
+  font-weight: 750;
+}
+.local-shop h2 {
+  margin: 36px 0 14px;
+  font-size: 26px;
+  font-weight: 650;
+}
+.local-shop p {
+  margin: 14px 0;
+  max-width: 65ch;
+}
+.local-shop a:hover {
+  text-decoration: underline;
+}
+.shop-hero {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  padding: clamp(20px, 4vw, 48px);
+  background: #eef1e8;
+  border-radius: 18px;
+  margin: 26px 0;
+}
+.shop-hero small {
+  letter-spacing: 0.16em;
+}
+.shop-hero a,
+.shop-grid a {
+  display: grid;
+  align-content: center;
+  background: white;
+  border: 1px solid #dde3dc;
+  padding: 18px;
+  border-radius: 14px;
+}
+.local-shop img {
+  object-fit: contain;
+  max-width: 100%;
+  margin: auto;
+}
+.local-shop form {
+  margin-top: 28px;
+}
+.local-shop label,
+.local-shop span {
+  display: block;
+  font-weight: 600;
+}
+.local-shop input,
+.local-shop button {
+  border: 1px solid #72827b;
+  border-radius: 6px;
+  padding: 8px 12px;
+  max-width: 100%;
+  margin: 6px 4px 0 0;
+}
+.local-shop button {
+  background: #163b36;
+  color: white;
+}
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+@media (max-width: 620px) {
+  .shop-hero {
+    grid-template-columns: 1fr;
+  }
+  .shop-hero img {
+    height: 130px;
+  }
+}
+.retail-header {
+  background: #153939;
+  color: white;
+  padding: 16px max(5%, calc((100% - 1020px) / 2));
+}
+.retail-header > div,
+.retail-header nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.retail-header nav {
+  font-size: 14px;
+  margin-top: 14px;
+  border-top: 1px solid #ffffff35;
+  padding-top: 12px;
+}
+.retail-header .wordmark {
+  font-size: 27px;
+  font-weight: 800;
+}
+.wordmark span {
+  color: #b7efd4;
+}
+.retail-header form {
+  display: flex;
+  flex: 1;
+  min-width: 160px;
+}
+.retail-header input {
+  width: 100%;
+  background: white;
+  color: #163b36;
+  padding: 8px 12px;
+  border-radius: 6px 0 0 6px;
+}
+.retail-header button {
+  background: #bbdfcc;
+  color: #163b36;
+  padding: 8px 12px;
+  border-radius: 0 6px 6px 0;
+}
+.local-shop select {
+  padding: 9px;
+  border: 1px solid #bed0ca;
+  border-radius: 6px;
+  margin: 4px;
+}
+.product-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin: 32px 0;
+}
+.product-layout h1 {
+  font-size: clamp(26px, 4vw, 44px);
+}
+@media (max-width: 680px) {
+  .product-layout {
+    grid-template-columns: 1fr;
+  }
+  .retail-header nav {
+    gap: 12px;
+  }
+  .retail-header > div {
+    gap: 8px;
+  }
+}
+.local-shop textarea {
+  display: block;
+  width: min(100%, 40rem);
+  min-height: 8rem;
+  border: 1px solid #72827b;
+  border-radius: 8px;
+  padding: 10px;
+}
+.local-shop footer {
+  margin-top: 40px;
+}
+.retail-header aside {
+  font-size: 13px;
+  margin-bottom: 12px;
+  color: #c6eedd;
+}
+.location-card {
+  padding: 18px;
+  border: 1px solid #d4dfd8;
+  border-radius: 12px;
+}
+.location-card a {
+  display: inline-block;
+  margin-right: 12px;
+  padding: 0;
+  border: 0;
+}
+.promise-strip {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  background: #eff3ed;
+  padding: 16px;
+  border-radius: 10px;
+}
+.chat-shop {
+  position: fixed;
+  bottom: 14px;
+  right: 12px;
+  padding: 10px 18px;
+  border-radius: 30px;
+  background: #154c3a;
+  color: white;
+  z-index: 4;
+}
+.sticky-buy {
+  display: none;
+}
+@media (max-width: 680px) {
+  .sticky-buy {
+    position: sticky;
+    bottom: 0;
+    background: white;
+    border-top: 1px solid #ccc;
+    display: flex;
+    gap: 12px;
+    padding: 8px;
+    align-items: center;
+  }
+  .shop-grid {
+    min-width: 0;
+  }
+}
+.mobile-departments {
+  display: none;
+}
+@media (max-width: 680px) {
+  .retail-header nav {
+    display: none;
+  }
+  .mobile-departments {
+    display: block;
+    margin-top: 10px;
+  }
+  .mobile-departments div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 12px 0;
+    gap: 8px;
+  }
+  .retail-header form {
+    min-width: 120px;
+  }
+  .retail-header input {
+    min-width: 0;
+  }
+  .local-shop h1 {
+    overflow-wrap: anywhere;
+  }
+}
+.repair-flow-hero .repair-booking-copy { max-width: 1080px; }
+.repair-entry-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin:30px 0 22px; }
+.repair-entry-card { min-height:190px; display:flex; flex-direction:column; align-items:flex-start; gap:12px; padding:24px; border:1px solid #dfe4e8; border-radius:16px; color:#17212b; background:#fff; text-decoration:none; transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease; }
+.repair-entry-card:hover { transform:translateY(-2px); border-color:#00a84f; box-shadow:0 12px 30px rgba(23,33,43,.08); }
+.repair-entry-card strong { font-size:23px; line-height:1.2; }
+.repair-entry-card > span:not(.repair-entry-kicker) { color:#5d6872; line-height:1.5; }
+.repair-entry-card b { margin-top:auto; color:#078b45; }
+.repair-entry-card b span { margin-left:7px; }
+.repair-entry-kicker { color:#078b45; font-size:11px; font-weight:800; letter-spacing:.11em; }
+.repair-entry-dark { color:#fff; background:#17212b; border-color:#17212b; }
+.repair-entry-dark > span:not(.repair-entry-kicker) { color:#d4dce2; }
+.repair-entry-dark b { color:#50db8c; }
+.repair-flow-request { max-width:1180px; }
+.repair-flow-request .repair-request-heading { padding:30px 0 22px; }
+.repair-flow-request .repair-request-heading h1 { max-width:850px; font-size:clamp(36px,5vw,58px); letter-spacing:-.04em; }
+.repair-flow-card { margin:18px 0 68px; padding:clamp(20px,4vw,42px); border:1px solid #e0e5e9; border-radius:18px; background:#fff; box-shadow:0 12px 42px rgba(23,33,43,.06); }
+.repair-flow-progress { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:34px; padding-bottom:20px; border-bottom:1px solid #e8ecef; }
+.repair-flow-progress > div { display:flex; align-items:center; gap:9px; color:#67727c; font-size:13px; }
+.repair-flow-progress i { width:30px; height:30px; display:grid; place-items:center; flex:0 0 30px; border-radius:50%; background:#e8ecef; color:#5d6872; font-style:normal; font-weight:800; }
+.repair-flow-progress .active { color:#17212b; font-weight:700; }
+.repair-flow-progress .active i,.repair-flow-progress .complete i { color:#fff; background:#00a84f; }
+.repair-flow-step h2 { margin:8px 0 14px; font-size:clamp(26px,3vw,36px); letter-spacing:-.025em; color:#17212b; }
+.repair-flow-step h3 { margin:26px 0 12px; color:#17212b; font-size:18px; }
+.repair-flow-step > p { color:#5d6872; line-height:1.6; }
+.repair-choice-grid,.repair-model-grid,.repair-fault-grid,.repair-mode-grid,.repair-shop-choice-grid,.repair-time-grid { display:grid; gap:12px; }
+.repair-choice-grid { grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); }
+.repair-category-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.repair-choice-grid button,.repair-model-grid button,.repair-time-grid button { min-height:62px; padding:14px; border:1px solid #dfe4e8; border-radius:12px; color:#17212b; background:#f7f8f9; font:inherit; cursor:pointer; }
+.repair-choice-grid button.selected,.repair-model-grid button.selected,.repair-time-grid button.selected,.repair-fault-card.selected,.repair-mode-grid button.selected,.repair-shop-choice-grid button.selected { border:2px solid #00a84f; background:#e9fff2; }
+.repair-model-grid { grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); }
+.repair-model-grid button { text-align:left; background:white; }
+.repair-fault-grid { grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); }
+.repair-fault-card { display:flex; flex-direction:column; gap:8px; min-height:112px; padding:16px; border:1px solid #dfe4e8; border-radius:12px; background:#fff; text-align:left; cursor:pointer; font:inherit; }
+.repair-fault-card span { color:#17212b; font-weight:700; }
+.repair-fault-card strong { color:#078b45; font-size:20px; }
+.repair-fault-card small { color:#68747e; }
+.repair-mode-grid { grid-template-columns:repeat(3,minmax(0,1fr)); margin:18px 0 24px; }
+.repair-mode-grid button,.repair-shop-choice-grid button { display:flex; flex-direction:column; align-items:flex-start; gap:9px; padding:18px; border:1px solid #dfe4e8; border-radius:12px; background:#fff; color:#17212b; font:inherit; text-align:left; cursor:pointer; }
+.repair-mode-grid button span,.repair-shop-choice-grid button span { color:#5d6872; font-size:14px; line-height:1.45; }
+.repair-mode-grid button small,.repair-shop-choice-grid button small { color:#078b45; font-weight:700; }
+.repair-shop-choice-grid { grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); }
+.repair-time-grid { grid-template-columns:repeat(auto-fill,minmax(90px,1fr)); }
+.repair-flow-label { display:flex; flex-direction:column; gap:8px; margin:20px 0; color:#17212b; font-weight:700; }
+.repair-flow-label > span { color:#69747d; font-size:14px; font-weight:400; line-height:1.5; }
+.repair-flow-label input,.repair-flow-label textarea { width:100%; box-sizing:border-box; padding:13px 14px; border:1px solid #cfd6db; border-radius:9px; background:#fff; color:#17212b; font:inherit; }
+.repair-flow-contact-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 16px; }
+.repair-flow-contact-grid .repair-flow-label:last-child { grid-column:1/-1; }
+.repair-flow-terms { display:flex; align-items:flex-start; gap:9px; margin:22px 0; color:#3f4b54; font-size:14px; }
+.repair-flow-terms input { margin-top:3px; }
+.repair-flow-terms a { color:#078b45; }
+.repair-flow-summary { padding:8px 18px; border:1px solid #e2e7ea; border-radius:12px; background:#f7f9fa; }
+.repair-flow-summary p { display:flex; justify-content:space-between; gap:20px; margin:0; padding:12px 0; border-bottom:1px solid #e1e6e9; }
+.repair-flow-summary p:last-child { border-bottom:0; }
+.repair-flow-summary span { color:#64707a; }
+.repair-flow-summary strong { text-align:right; }
+.repair-flow-actions { display:flex; justify-content:flex-end; gap:12px; margin-top:26px; }
+.repair-flow-actions button { min-height:46px; padding:12px 20px; border-radius:999px; font:inherit; font-weight:700; cursor:pointer; }
+.repair-flow-actions button:disabled { opacity:.45; cursor:not-allowed; }
+.repair-flow-actions .repair-primary-action { border:0; color:white; background:#078b45; }
+.repair-flow-actions .repair-secondary-action { border:1px solid #ccd3d8; color:#17212b; background:white; }
+.repair-flow-notice { padding:14px 16px; border-left:3px solid #00a84f; border-radius:5px; background:#effbf4; color:#31443a!important; }
+.repair-flow-error { padding:12px 16px; border:1px solid #e6a2a2; border-radius:8px; color:#9d2525; background:#fff4f4; }
+.repair-flow-success { margin:40px 0 80px; padding:clamp(24px,5vw,48px); border:1px solid #dfe5e9; border-radius:18px; background:#fff; }
+.repair-flow-success h2 { margin:10px 0; color:#17212b; font-size:32px; }
+.repair-flow-reference { margin:24px 0; padding:16px; background:#f2f8f4; border-radius:10px; }
+.fonfix-repair-page { color:#101828; background:#fff; }
+.fonfix-header { height:64px; box-sizing:border-box; display:flex; align-items:center; gap:42px; padding:0 max(24px,calc((100vw - 1135px)/2)); border-bottom:1px solid #edf0f2; background:#fff; color:#101828; }
+.fonfix-wordmark { display:inline-flex; align-items:center; color:#101828; font-size:21px; font-weight:900; letter-spacing:-1.6px; text-decoration:none; white-space:nowrap; }
+.fonfix-wordmark span { position:relative; }
+.fonfix-wordmark span:after { content:""; position:absolute; left:1px; right:1px; bottom:-3px; height:3px; background:#00c853; }
+.fonfix-wordmark b { font-weight:900; }
+.fonfix-header nav { display:flex; align-items:center; justify-content:center; gap:clamp(16px,3vw,38px); flex:1; }
+.fonfix-header nav a,.fonfix-header-actions a { color:#344054; font-size:14px; font-weight:500; text-decoration:none; white-space:nowrap; }
+.fonfix-header nav a:first-child { color:#078b45; }
+.fonfix-header nav a span { margin-left:5px; color:#667085; }
+.fonfix-header-actions { display:flex; gap:18px; align-items:center; }
+.fonfix-header-actions a { font-size:22px; }
+.fonfix-footer { background:#f2f4f7; color:#101828; }
+.fonfix-footer-main { max-width:1135px; margin:auto; padding:34px 24px 32px; display:grid; grid-template-columns:1.2fr repeat(3,1fr); gap:32px; }
+.fonfix-footer-main section { display:flex; flex-direction:column; gap:7px; }
+.fonfix-footer-main h2 { margin:0 0 7px; font-size:17px; }
+.fonfix-footer-main section a { color:#0b6b3a; font-size:13px; line-height:1.5; text-decoration:none; }
+.fonfix-footer-bottom { min-height:58px; box-sizing:border-box; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:12px max(24px,calc((100vw - 1135px)/2)); background:white; color:#667085; font-size:12px; }
+.fonfix-chat { position:fixed; z-index:20; right:18px; bottom:18px; display:grid; place-items:center; width:58px; height:58px; border-radius:50%; color:white; background:linear-gradient(135deg,#00c853,#00a651); box-shadow:0 6px 18px #0b2e2335; font-size:25px; text-decoration:none; }
+.fonfix-info-page { max-width:1135px; min-height:62vh; box-sizing:border-box; margin:auto; padding:55px 24px 70px; color:#101828; }
+.fonfix-info-page>header { max-width:760px; margin:0 auto 38px; text-align:center; }
+.fonfix-info-page>header h1 { margin:10px 0; font-size:clamp(38px,5vw,54px); line-height:1.08; letter-spacing:-.04em; }
+.fonfix-info-page>header p { color:#475467; font-size:16px; line-height:1.6; }
+.fonfix-option-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+.fonfix-option-grid article { min-height:280px; display:flex; flex-direction:column; align-items:flex-start; padding:25px; border:1px solid #e3e6ea; border-radius:16px; background:#fff; }
+.fonfix-option-icon { display:grid; place-items:center; width:42px; height:42px; border-radius:12px; color:#078b45; background:#eafff1; font-size:22px; }
+.fonfix-option-grid h2 { margin:18px 0 9px; font-size:21px; line-height:1.25; }
+.fonfix-option-grid p { margin:0 0 15px; color:#667085; line-height:1.6; }
+.fonfix-option-grid small { margin-top:auto; color:#078b45; font-weight:700; }
+.fonfix-option-grid a,.fonfix-info-note a { display:inline-block; margin-top:18px; padding:13px 18px; border-radius:999px; color:#fff; background:#0b2e23; font-size:13px; font-weight:700; text-decoration:none; }
+.fonfix-option-grid a b { margin-left:10px; }
+.fonfix-info-note { margin:34px 0 0; padding:26px; border-radius:16px; background:#f2f4f7; text-align:center; }
+.fonfix-info-note h2 { margin:0; font-size:24px; }
+.fonfix-info-note p { color:#667085; }
+.fonfix-booking-hero { position:relative; overflow:hidden; background:#f1f4f6; }
+.fonfix-booking-hero:after { content:""; position:absolute; width:340px; height:340px; right:-80px; top:-175px; border-radius:50%; background:#e9eef0; }
+.fonfix-booking-hero-inner { position:relative; z-index:1; max-width:1135px; margin:0 auto; padding:30px 24px 25px; }
+.fonfix-booking-hero h1 { margin:9px 0 8px; max-width:850px; font-size:clamp(40px,5vw,56px); line-height:1.04; letter-spacing:-.045em; font-weight:800; }
+.fonfix-booking-hero h1 span { color:#00c853; }
+.fonfix-booking-hero p { margin:0; color:#475467; font-size:16px; }
+.fonfix-repair-page .repair-flow-card { max-width:1135px; margin:0 auto; padding:28px 24px 40px; border:0; border-radius:0; box-shadow:none; }
+.fonfix-repair-page .repair-flow-progress { grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin:0 0 30px; padding:0 0 23px; border-bottom:1px solid #dfe4e8; }
+.fonfix-repair-page .repair-flow-progress>div { position:relative; gap:9px; font-size:13px; }
+.fonfix-repair-page .repair-flow-progress>div:not(:last-child):after { content:""; position:absolute; z-index:0; top:15px; left:37px; right:0; height:1px; background:#d0d5dd; transform:translateX(11px); }
+.fonfix-repair-page .repair-flow-progress i { position:relative; z-index:1; width:30px; height:30px; flex-basis:30px; background:#e8eaed; }
+.fonfix-repair-page .repair-flow-progress .active i,.fonfix-repair-page .repair-flow-progress .complete i { background:#00c853; }
+.fonfix-repair-page .repair-flow-step h2 { margin:8px 0 16px; font-size:clamp(26px,3vw,32px); letter-spacing:-.035em; }
+.fonfix-repair-item { display:flex; justify-content:space-between; align-items:center; gap:20px; margin:18px 0 20px; padding:18px 20px; border:1px solid #e3e6ea; border-radius:12px; background:#f7f8f9; }
+.fonfix-repair-item>div { display:flex; flex-direction:column; gap:5px; }
+.fonfix-repair-item small { color:#078b45; font-size:10px; font-weight:800; letter-spacing:.1em; }
+.fonfix-repair-item strong { color:#101828; font-size:16px; }
+.fonfix-repair-item span { color:#667085; font-size:13px; }
+.fonfix-repair-item>b { color:#101828; font-size:20px; white-space:nowrap; }
+.repair-category-tabs { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:22px 0 28px; }
+.repair-category-tabs button { min-height:62px; display:flex; justify-content:center; align-items:center; gap:10px; padding:12px; border:1px solid #e3e6ea; border-radius:12px; color:#344054; background:#f7f8f9; font-family:inherit; font-size:14px; font-weight:500; cursor:pointer; }
+.repair-category-tabs button span { font-size:20px; color:#344054; }
+.repair-category-tabs button.selected { border:2px solid #00c853; color:#101828; background:#eafff1; }
+.fonfix-repair-page .repair-flow-step h3 { margin:22px 0 12px; font-size:18px; font-weight:700; }
+.repair-calendar-field { position:relative; width:min(100%,640px); }
+.repair-calendar-trigger { display:flex; align-items:center; gap:12px; width:100%; min-height:48px; padding:11px 14px; border:1px solid #98a2b3; border-radius:8px; background:#fff; color:#344054; font:inherit; font-weight:500; text-align:left; cursor:pointer; }
+.repair-calendar-trigger>span { color:#078b45; }
+.repair-calendar-popover { position:absolute; z-index:10; top:calc(100% + 8px); left:0; width:min(640px,calc(100vw - 42px)); padding:20px; border:1px solid #e3e6ea; border-radius:14px; background:#fff; box-shadow:0 18px 50px #10182824; }
+.repair-calendar-heading { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; }
+.repair-calendar-heading strong { font-size:16px; }
+.repair-calendar-heading button { width:36px; height:36px; border:1px solid #e3e6ea; border-radius:50%; background:#fff; color:#344054; font-size:22px; cursor:pointer; }
+.repair-calendar-grid { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:6px; }
+.repair-calendar-grid>span { display:grid; place-items:center; height:30px; color:#667085; font-size:12px; font-weight:600; }
+.repair-calendar-grid>button { min-height:46px; border:1px solid #e3e6ea; border-radius:8px; background:#fff; color:#344054; font:inherit; cursor:pointer; }
+.repair-calendar-grid>button:hover:not(:disabled) { border-color:#00c853; background:#eafff1; }
+.repair-calendar-grid>button.selected { border-color:#00c853; color:#fff; background:#00c853; }
+.repair-calendar-grid>button:disabled { border-color:transparent; color:#c2c7d0; background:#fff; cursor:default; }
+.repair-calendar-weekdays { margin-bottom:5px; }
+.repair-brand-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; }
+.repair-brand-grid button { min-height:98px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; padding:12px; border:1px solid #e3e6ea; border-radius:14px; color:#101828; background:white; font:inherit; cursor:pointer; transition:border-color .16s,background .16s,transform .16s; }
+.repair-brand-grid button:hover { border-color:#00c853; transform:translateY(-1px); }
+.repair-brand-grid button.selected { border:2px solid #00c853; background:#eafff1; }
+.repair-brand-mark { display:grid; place-items:center; height:24px; min-width:24px; color:#475467; font-size:19px; font-weight:800; }
+.repair-brand-grid strong { font-size:14px; }
+.repair-brand-grid small { color:#667085; font-size:11px; }
+.repair-flow-hint { margin:12px 0 0; color:#667085; font-size:12px; }
+.fonfix-repair-page .repair-model-grid { grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); }
+.fonfix-repair-page .repair-model-grid button { min-height:52px; border-radius:10px; }
+.repair-help-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:30px 0 6px; }
+.repair-help-grid article { min-height:145px; padding:20px; border:1px solid #e3e6ea; border-radius:14px; background:#fff; }
+.repair-help-grid article>span { display:inline-grid; place-items:center; width:28px; height:28px; border-radius:8px; background:#eafff1; color:#078b45; }
+.repair-help-grid h3 { margin:12px 0 6px!important; font-size:17px!important; }
+.repair-help-grid p { margin:0 0 12px; color:#667085; font-size:13px; line-height:1.5; }
+.repair-help-grid a { color:#078b45; font-size:13px; font-weight:700; text-decoration:none; }
+.fonfix-booking-lower { max-width:1135px; margin:0 auto; padding:0 24px 55px; }
+.fonfix-booking-lower>.repair-help-grid { display:none; }
+.fonfix-booking-faq { max-width:840px; margin:38px auto; }
+.fonfix-booking-faq h2 { margin:8px 0 20px; font-size:30px; }
+.fonfix-booking-faq details { border-bottom:1px solid #e3e6ea; }
+.fonfix-booking-faq summary { padding:17px 3px; font-size:15px; font-weight:600; cursor:pointer; }
+.fonfix-booking-faq details p { margin:0 0 18px; color:#667085; line-height:1.6; }
+.fonfix-repair-page .repair-flow-actions .repair-primary-action { background:#0b2e23; }
+.fonfix-repair-page .repair-flow-actions button { min-height:46px; }
+@media (max-width:760px) {
+ .fonfix-header { height:auto; min-height:60px; justify-content:space-between; gap:12px; padding:10px 18px; }
+ .fonfix-option-grid { grid-template-columns:1fr; }
+ .fonfix-info-page { padding:38px 18px 50px; }
+ .fonfix-header nav { order:3; width:100%; flex:0 0 100%; justify-content:flex-start; overflow:auto; gap:19px; padding:8px 0 3px; }
+ .fonfix-header { flex-wrap:wrap; }
+ .fonfix-header nav a { font-size:12px; }
+ .fonfix-footer-main { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+ .fonfix-footer-bottom { align-items:flex-start; flex-direction:column; }
+ .fonfix-booking-hero-inner { padding:27px 20px 22px; }
+ .fonfix-booking-hero h1 { font-size:40px; }
+ .fonfix-repair-page .repair-flow-card { padding:20px 18px 32px; }
+ .repair-category-tabs { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+ .repair-category-tabs button { min-height:58px; font-size:12px; }
+ .repair-brand-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .repair-brand-grid button { min-height:84px; }
+ .repair-brand-other { min-height:84px; }
+ .fonfix-repair-page .repair-flow-progress { gap:8px; }
+ .fonfix-repair-page .repair-flow-progress>div { gap:6px; font-size:11px; }
+ .fonfix-repair-page .repair-flow-progress>div:not(:last-child):after { display:none; }
+ .fonfix-repair-page .repair-mode-grid { grid-template-columns:1fr; }
+ .fonfix-repair-item { align-items:flex-start; }
+ .repair-help-grid { grid-template-columns:1fr; }
+ .repair-calendar-popover { padding:12px; }
+ .repair-calendar-grid { gap:3px; }
+ .repair-calendar-grid>button { min-height:40px; }
+}
+.fonfix-product-page,.fonfix-collection-page { max-width:1135px; min-height:65vh; box-sizing:border-box; margin:auto; padding:24px 24px 64px; color:#101828; }
+.fonfix-product-breadcrumb { display:flex; flex-wrap:wrap; gap:9px; align-items:center; color:#667085; font-size:13px; }
+.fonfix-product-breadcrumb a { color:#475467; text-decoration:none; }
+.fonfix-product-layout { display:grid; grid-template-columns:1fr 1fr; gap:48px; margin:30px 0 55px; }
+.fonfix-product-visual { min-height:430px; display:grid; place-items:center; border:1px solid #e3e6ea; border-radius:16px; background:#f7f8f9; }
+.fonfix-device-silhouette { width:min(48%,310px); min-width:210px; aspect-ratio:.66; display:flex; flex-direction:column; justify-content:space-between; align-items:center; padding:26px 14px; border:8px solid #252b32; border-radius:34px; background:linear-gradient(155deg,#57646f,#111820 72%); color:white; box-shadow:0 24px 40px #10182838; text-align:center; }
+.fonfix-device-silhouette span { align-self:flex-start; font-size:12px; opacity:.76; }
+.fonfix-device-silhouette b { font-size:17px; line-height:1.25; }
+.fonfix-product-copy h1 { margin:8px 0 12px; font-size:clamp(34px,4vw,44px); line-height:1.08; letter-spacing:-.04em; }
+.fonfix-product-subtitle { margin:0 0 24px; color:#667085; line-height:1.6; }
+.fonfix-product-label { display:block; margin:20px 0 9px; font-size:14px; font-weight:700; }
+.fonfix-product-options { display:grid; gap:8px; }
+.fonfix-product-options a { display:flex; justify-content:space-between; align-items:center; gap:15px; min-height:44px; padding:10px 13px; border:1px solid #98a2b3; border-radius:8px; color:#344054; text-decoration:none; }
+.fonfix-product-options a:hover { border-color:#00c853; background:#eafff1; }
+.fonfix-product-options b { color:#101828; white-space:nowrap; }
+.fonfix-product-cta { display:flex; justify-content:center; align-items:center; gap:14px; min-height:48px; margin:18px 0; padding:0 20px; border-radius:999px; color:white; background:#0b2e23; font-size:14px; font-weight:700; text-decoration:none; }
+.fonfix-product-benefits { padding-left:20px; color:#475467; font-size:14px; line-height:1.9; }
+.fonfix-product-faq { max-width:850px; margin:0 auto; }
+.fonfix-product-faq h2 { font-size:28px; }
+.fonfix-product-faq details { border-bottom:1px solid #e3e6ea; }
+.fonfix-product-faq summary { padding:17px 0; font-weight:600; cursor:pointer; }
+.fonfix-product-faq p { color:#667085; line-height:1.6; }
+.fonfix-collection-page { padding-top:54px; }
+.fonfix-collection-page>header { max-width:820px; }
+.fonfix-collection-page>header h1 { margin:9px 0; font-size:clamp(38px,5vw,54px); line-height:1.08; letter-spacing:-.045em; }
+.fonfix-collection-page>header p { color:#667085; }
+.fonfix-collection-toolbar { display:flex; justify-content:space-between; align-items:center; margin:30px 0 16px; color:#667085; font-size:13px; }
+.fonfix-collection-toolbar label { display:flex; align-items:center; gap:8px; }
+.fonfix-collection-toolbar select { min-height:40px; padding:0 11px; border:1px solid #98a2b3; border-radius:8px; background:white; color:#344054; font:inherit; }
+.fonfix-model-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; }
+.fonfix-model-grid article { overflow:hidden; min-width:0; padding:14px; border:1px solid #e3e6ea; border-radius:16px; background:#fff; }
+.fonfix-model-image { height:190px; display:flex; flex-direction:column; justify-content:space-between; align-items:center; padding:14px; border-radius:12px; color:#fff; background:linear-gradient(145deg,#f2f4f7,#e5e9ed); }
+.fonfix-model-image span { align-self:flex-start; color:#667085; font-size:11px; }
+.fonfix-model-image b { width:90px; min-height:138px; display:flex; justify-content:center; align-items:flex-end; padding:0 7px 12px; border:5px solid #252b32; border-radius:18px; color:white; background:linear-gradient(160deg,#77838d,#151b21); font-size:9px; text-align:center; box-shadow:0 12px 20px #10182824; }
+.fonfix-model-grid h2 { min-height:40px; margin:14px 2px 5px; font-size:15px; line-height:1.35; }
+.fonfix-model-grid p { min-height:20px; margin:0 2px 14px; color:#667085; font-size:13px; }
+.fonfix-model-grid article>a { display:flex; justify-content:center; align-items:center; gap:9px; min-height:44px; border-radius:999px; color:white; background:#0b2e23; font-size:13px; font-weight:700; text-decoration:none; }
+.fonfix-pagination { display:flex; justify-content:center; gap:8px; margin:30px 0; }
+.fonfix-pagination a { display:grid; place-items:center; width:40px; height:40px; border-radius:50%; border:1px solid #e3e6ea; color:#344054; text-decoration:none; }
+.fonfix-pagination a.active { border-color:#00c853; color:white; background:#00c853; }
+.fonfix-collection-bottom { margin:45px 0 0; padding:24px; border-radius:16px; background:#f2f4f7; }
+.fonfix-collection-bottom a { color:#078b45; font-weight:700; }
+.fonfix-info-actions { display:flex; justify-content:center; gap:10px; margin-top:20px; }
+.fonfix-info-actions a { display:inline-flex; align-items:center; justify-content:center; min-height:45px; padding:0 20px; border-radius:999px; color:#fff; background:#0b2e23; font-size:13px; font-weight:700; text-decoration:none; }
+.fonfix-info-actions a.secondary { border:1px solid #cfd5dc; color:#344054; background:white; }
+.fonfix-brand-tiles { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; }
+.fonfix-brand-tiles>a { display:flex; flex-direction:column; gap:15px; min-height:220px; padding:16px; border:1px solid #e3e6ea; border-radius:16px; color:#101828; background:white; text-decoration:none; }
+.fonfix-tile-device { flex:1; display:grid; place-items:center; border-radius:12px; color:#202a35; background:linear-gradient(145deg,#f1f3f5,#e3e7eb); font-size:25px; font-weight:700; }
+.fonfix-brand-tiles>a>b { color:#078b45; font-size:14px; }
+.fonfix-faq-page>header { max-width:850px; }
+.fonfix-faq-list { max-width:850px; margin:38px auto 0; }
+.fonfix-faq-list h2 { margin:32px 0 12px; font-size:22px; }
+.fonfix-faq-list details { border-bottom:1px solid #e3e6ea; }
+.fonfix-faq-list summary { min-height:55px; display:flex; align-items:center; cursor:pointer; font-size:14px; font-weight:600; }
+.fonfix-faq-list details p { color:#667085; line-height:1.6; }
+.fonfix-location-detail { display:grid; grid-template-columns:1.2fr 1fr; gap:24px; max-width:1000px; margin:30px auto; padding:20px; border:1px solid #e3e6ea; border-radius:16px; }
+.fonfix-location-detail img { width:100%; height:280px; object-fit:cover; border-radius:12px; }
+.fonfix-location-detail h2 { margin:5px 0 12px; font-size:23px; }
+.fonfix-location-detail p { color:#667085; }
+.fonfix-location-detail a,.fonfix-location-services a,.fonfix-simple-form a { color:#078b45; font-weight:700; text-decoration:none; }
+.fonfix-location-services,.fonfix-simple-form { max-width:1000px; margin:30px auto; padding:24px; border-radius:16px; background:#f2f4f7; }
+.fonfix-impact-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:15px; max-width:1000px; margin:28px auto; }
+.fonfix-impact-grid article { display:flex; flex-direction:column; align-items:center; gap:7px; padding:20px; border:1px solid #e3e6ea; border-radius:14px; }
+.fonfix-impact-grid b { color:#078b45; font-size:23px; }
+.fonfix-impact-grid span { color:#667085; font-size:12px; text-align:center; }
+.fonfix-locations-page { max-width:1135px; min-height:65vh; box-sizing:border-box; margin:auto; padding:54px 24px 70px; color:#101828; }
+.fonfix-locations-page>header { margin:0 0 32px; }
+.fonfix-locations-page>header h1 { margin:8px 0; font-size:clamp(38px,5vw,54px); letter-spacing:-.04em; }
+.fonfix-locations-page>header p { color:#667085; }
+.fonfix-location-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
+.fonfix-location-grid article { overflow:hidden; border:1px solid #e3e6ea; border-radius:16px; background:#fff; }
+.fonfix-location-grid article>img,.fonfix-location-placeholder { width:100%; height:220px; object-fit:cover; }
+.fonfix-location-placeholder { display:grid; place-items:center; color:#667085; background:linear-gradient(145deg,#e6eaee,#f3f5f6); font-size:18px; font-weight:800; }
+.fonfix-location-grid article>div:last-child { padding:19px 21px 21px; }
+.fonfix-location-grid h2 { margin:0 0 7px; font-size:20px; }
+.fonfix-location-grid p { color:#667085; font-size:13px; line-height:1.55; }
+.fonfix-location-grid article>div>div { display:flex; flex-wrap:wrap; gap:10px; margin-top:15px; }
+.fonfix-location-grid article a { display:inline-flex; align-items:center; min-height:40px; padding:0 15px; border:1px solid #0b2e23; border-radius:999px; color:#0b2e23; font-size:13px; font-weight:700; text-decoration:none; }
+.fonfix-location-grid article a:last-child { color:white; background:#0b2e23; }
+.fonfix-search-page { max-width:1135px; min-height:66vh; box-sizing:border-box; margin:auto; padding:26px 24px 64px; color:#101828; }
+.fonfix-search-page h1 { margin:26px 0 8px; font-size:clamp(34px,4vw,46px); letter-spacing:-.04em; }
+.fonfix-search-intro { color:#667085; }
+.fonfix-search-form { display:flex; gap:8px; max-width:780px; margin:24px 0; }
+.fonfix-search-form input { flex:1; min-width:0; min-height:48px; padding:0 14px; border:1px solid #98a2b3; border-radius:8px; color:#101828; font:inherit; }
+.fonfix-search-form button,.fonfix-collection-toolbar form button { min-height:44px; padding:0 17px; border:0; border-radius:999px; color:white; background:#0b2e23; font:inherit; font-size:13px; font-weight:700; cursor:pointer; }
+.fonfix-collection-toolbar form { display:flex; align-items:center; gap:8px; }
+.fonfix-model-grid article>strong { display:block; min-height:22px; margin:5px 2px; }
+.fonfix-model-grid article>a { margin-top:10px; }
+.fonfix-search-empty { max-width:700px; margin:40px auto; padding:30px; border:1px solid #e3e6ea; border-radius:16px; text-align:center; }
+.fonfix-search-empty p { color:#667085; }
+.fonfix-search-empty a { color:#078b45; font-weight:700; }
+.fonfix-cart-page { max-width:1135px; min-height:65vh; box-sizing:border-box; padding:38px 24px 65px; color:#101828; }
+.fonfix-cart-page .checkout-heading h1 { font-size:clamp(34px,4vw,44px); letter-spacing:-.04em; }
+.fonfix-cart-page .fonfix-empty-cart { min-height:300px; display:flex; flex-direction:column; justify-content:center; align-items:center; padding:30px; border:1px solid #e3e6ea; border-radius:16px; text-align:center; }
+.fonfix-empty-cart>span { display:grid; place-items:center; width:58px; height:58px; margin-bottom:10px; border-radius:50%; color:#078b45; background:#eafff1; font-size:28px; }
+.fonfix-empty-cart h2 { margin:8px 0; font-size:23px; }
+.fonfix-empty-cart p { color:#667085; }
+.fonfix-empty-cart a { display:inline-flex; align-items:center; min-height:46px; padding:0 18px; border-radius:999px; color:#fff; background:#0b2e23; font-weight:700; text-decoration:none; }
+.fonfix-repair-cart-layout { display:grid; grid-template-columns:1.55fr 1fr; gap:30px; align-items:start; }
+.fonfix-repair-cart-heading { margin:4px 0 24px; }
+.fonfix-repair-cart-heading h1 { margin:8px 0; font-size:clamp(30px,4vw,40px); letter-spacing:-.04em; }
+.fonfix-repair-cart-heading p { color:#667085; }
+.fonfix-cart-repair-item { display:grid; grid-template-columns:90px 1fr auto; align-items:center; gap:16px; padding:20px; border:1px solid #e3e6ea; border-radius:16px; }
+.fonfix-cart-thumb { width:90px; height:90px; display:grid; place-items:center; border-radius:12px; color:#344054; background:linear-gradient(145deg,#f2f4f7,#e4e8ec); font-size:12px; font-weight:700; text-align:center; }
+.fonfix-cart-repair-item h2 { margin:0 0 5px; font-size:18px; }
+.fonfix-cart-repair-item p { margin:0 0 5px; color:#475467; font-size:14px; }
+.fonfix-cart-repair-item small { color:#667085; font-size:12px; }
+.fonfix-cart-repair-item>b { font-size:16px; white-space:nowrap; }
+.fonfix-cart-mode-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:15px 0 24px; }
+.fonfix-cart-mode-grid button { min-height:122px; display:flex; flex-direction:column; align-items:flex-start; gap:7px; padding:13px; border:1px solid #d0d5dd; border-radius:12px; color:#344054; background:#fff; text-align:left; cursor:pointer; }
+.fonfix-cart-mode-grid button.selected { border:2px solid #00c853; background:#eafff1; }
+.fonfix-cart-mode-grid button>span { color:#078b45; font-size:20px; }
+.fonfix-cart-mode-grid button>b { font-size:12px; line-height:1.35; }
+.fonfix-cart-mode-grid button>small { color:#667085; font-size:10px; line-height:1.4; }
+.fonfix-cart-section-title { margin:20px 0 10px; font-size:18px; }
+.fonfix-cart-store-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; }
+.fonfix-cart-store-grid button { min-height:82px; display:flex; flex-direction:column; align-items:flex-start; gap:5px; padding:12px; border:1px solid #d0d5dd; border-radius:11px; color:#101828; background:white; text-align:left; cursor:pointer; }
+.fonfix-cart-store-grid button.selected { border:2px solid #00c853; background:#eafff1; }
+.fonfix-cart-store-grid small { color:#667085; font-size:11px; }
+.fonfix-cart-store-grid strong { color:#078b45; }
+.fonfix-cart-summary { padding:22px; border:1px solid #e3e6ea; border-radius:16px; background:#f7f8f9; }
+.fonfix-cart-summary h2 { margin:0 0 4px; font-size:17px; }
+.fonfix-cart-summary>strong { font-size:24px; }
+.fonfix-cart-summary>p { color:#667085; font-size:12px; line-height:1.5; }
+.fonfix-cart-summary>div { display:flex; justify-content:space-between; gap:12px; padding:13px 0; border-top:1px solid #e3e6ea; font-size:13px; }
+.fonfix-cart-summary>div span { color:#667085; }
+.fonfix-cart-actions { display:flex; justify-content:space-between; gap:12px; margin:24px 0; }
+.fonfix-cart-actions a,.fonfix-cart-actions button { display:inline-flex; justify-content:center; align-items:center; min-height:48px; padding:0 18px; border:1px solid #cfd5dc; border-radius:999px; color:#344054; background:white; font:inherit; font-size:13px; font-weight:700; text-decoration:none; cursor:pointer; }
+.fonfix-cart-actions button:last-child { border-color:#0b2e23; color:white; background:#0b2e23; }
+.fonfix-cart-actions button:disabled { border-color:#d0d5dd; color:#fff; background:#d0d5dd; cursor:not-allowed; }
+.fonfix-cart-contact-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 14px; }
+.fonfix-cart-contact-grid .repair-flow-label:last-child { grid-column:1/-1; }
+.fonfix-cart-review { margin:24px 0; padding:8px 18px; border:1px solid #e3e6ea; border-radius:12px; }
+.fonfix-cart-review p { display:flex; justify-content:space-between; gap:18px; padding:11px 0; margin:0; border-bottom:1px solid #e3e6ea; font-size:13px; }
+.fonfix-cart-review p:last-child { border:0; }
+.fonfix-cart-review span { color:#667085; }
+.fonfix-cart-success { max-width:760px; margin:60px auto; padding:42px; border:1px solid #e3e6ea; border-radius:16px; text-align:center; }
+.fonfix-cart-success>span { display:grid; place-items:center; width:54px; height:54px; margin:auto; border-radius:50%; color:white; background:#00c853; font-size:25px; }
+.fonfix-cart-success h1 { font-size:34px; }
+.fonfix-cart-success p { color:#667085; }
+.fonfix-cart-success a { color:#078b45; font-weight:700; }
+.fonfix-home { color:#101828; }
+.fonfix-home-hero { position:relative; overflow:hidden; display:grid; grid-template-columns:1.08fr .92fr; align-items:center; gap:25px; min-height:410px; padding:45px max(24px,calc((100vw - 1135px)/2)); background:#f1f4f6; }
+.fonfix-home-hero h1 { margin:10px 0 12px; font-size:clamp(48px,6vw,70px); line-height:1.02; letter-spacing:-.055em; }
+.fonfix-home-hero h1 span { color:#00c853; }
+.fonfix-home-hero p { max-width:540px; color:#475467; font-size:17px; line-height:1.55; }
+.fonfix-home-actions { display:flex; flex-wrap:wrap; gap:11px; margin:23px 0 20px; }
+.fonfix-home-actions a { display:inline-flex; align-items:center; gap:15px; min-height:50px; padding:0 20px; border-radius:999px; color:#fff; background:#0b2e23; font-size:14px; font-weight:700; text-decoration:none; }
+.fonfix-home-actions a.secondary { border:1px solid #0b2e23; color:#0b2e23; background:transparent; }
+.fonfix-home-trust { display:flex; flex-wrap:wrap; gap:15px; color:#344054; font-size:12px; }
+.fonfix-home-art { position:relative; min-height:320px; display:grid; place-items:center; }
+.fonfix-home-orbit { position:absolute; width:min(100%,370px); aspect-ratio:1; border-radius:50%; background:radial-gradient(circle at 50% 44%,#d9ffe7 0 42%,#dff3e7 43% 60%,transparent 61%); }
+.fonfix-home-phone { position:relative; z-index:1; width:205px; height:280px; display:flex; flex-direction:column; justify-content:space-between; padding:24px 20px; border:8px solid #202a35; border-radius:33px; color:white; background:linear-gradient(150deg,#101828,#334155); box-shadow:0 24px 55px #10182848; transform:rotate(7deg); }
+.fonfix-home-phone span { color:#00c853; font-size:11px; font-weight:900; }
+.fonfix-home-phone b { font-size:25px; line-height:1.1; }
+.fonfix-home-devices,.fonfix-home-repairs,.fonfix-home-locations { max-width:1135px; margin:0 auto; padding:50px 24px; }
+.fonfix-home-section-heading { margin-bottom:22px; }
+.fonfix-home-section-heading h2,.fonfix-home-options h2 { margin:7px 0; font-size:32px; letter-spacing:-.035em; }
+.fonfix-home-section-heading p,.fonfix-home-options p { color:#667085; }
+.fonfix-home-device-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
+.fonfix-home-device-grid>a { display:flex; flex-direction:column; align-items:flex-start; gap:12px; min-height:145px; padding:18px; border:1px solid #e3e6ea; border-radius:15px; color:#101828; background:white; text-decoration:none; }
+.fonfix-home-device-grid>a>span { display:grid; place-items:center; width:34px; height:34px; border-radius:9px; color:#078b45; background:#eafff1; font-size:20px; }
+.fonfix-home-device-grid b { font-size:15px; }
+.fonfix-home-device-grid i,.fonfix-home-repair-grid i { margin-top:auto; color:#078b45; font-size:12px; font-style:normal; font-weight:700; }
+.fonfix-home-repairs { max-width:none; background:#f7f8f9; }
+.fonfix-home-repairs>.fonfix-home-section-heading,.fonfix-home-repair-grid,.fonfix-home-repairs>.fonfix-home-all { max-width:1087px; margin-left:auto; margin-right:auto; }
+.fonfix-home-repair-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:15px; }
+.fonfix-home-repair-grid>a { display:flex; flex-direction:column; gap:8px; min-height:180px; padding:18px; border:1px solid #e3e6ea; border-radius:14px; color:#101828; background:white; text-decoration:none; }
+.fonfix-home-repair-grid span { color:#078b45; font-size:10px; font-weight:800; letter-spacing:.1em; }
+.fonfix-home-repair-grid b { font-size:17px; }
+.fonfix-home-repair-grid small { color:#667085; }
+.fonfix-home-repair-grid strong { font-size:16px; }
+.fonfix-home-all { display:inline-block; margin-top:20px; color:#078b45; font-size:13px; font-weight:700; text-decoration:none; }
+.fonfix-home-options { max-width:1087px; margin:42px auto; padding:30px; display:grid; grid-template-columns:1fr 1fr; gap:30px; align-items:center; border-radius:18px; background:#eafff1; }
+.fonfix-home-options a { color:#078b45; font-weight:700; text-decoration:none; }
+.fonfix-home-option-icons { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.fonfix-home-option-icons span { display:grid; place-items:center; min-height:90px; padding:10px; border:1px solid #c7efda; border-radius:12px; background:white; color:#344054; font-size:12px; font-weight:700; text-align:center; }
+.fonfix-home-shop-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+.fonfix-home-shop-grid>a { overflow:hidden; display:flex; flex-direction:column; border:1px solid #e3e6ea; border-radius:14px; color:#101828; background:white; text-decoration:none; }
+.fonfix-home-shop-grid img,.fonfix-shop-placeholder { width:100%; height:150px; object-fit:cover; }
+.fonfix-shop-placeholder { display:grid; place-items:center; color:#667085; background:#f2f4f7; font-weight:800; }
+.fonfix-home-shop-grid b,.fonfix-home-shop-grid i { margin:10px 12px 0; }
+.fonfix-home-shop-grid i { margin-bottom:12px; color:#078b45; font-size:12px; font-style:normal; }
+@media (max-width:760px) { .fonfix-product-page,.fonfix-collection-page { padding:22px 18px 46px; } .fonfix-product-layout { grid-template-columns:1fr; gap:24px; } .fonfix-product-visual { min-height:340px; } .fonfix-model-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px; } .fonfix-model-image { height:150px; } .fonfix-model-image b { min-height:105px; width:70px; } .fonfix-brand-tiles { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; } .fonfix-brand-tiles>a { min-height:170px; padding:11px; } .fonfix-location-detail { grid-template-columns:1fr; padding:14px; } .fonfix-location-detail img { height:220px; } .fonfix-impact-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .fonfix-locations-page { padding:36px 18px 50px; } .fonfix-location-grid { grid-template-columns:1fr; } .fonfix-home-hero { grid-template-columns:1fr; padding:38px 20px 25px; } .fonfix-home-hero h1 { font-size:48px; } .fonfix-home-art { min-height:250px; } .fonfix-home-phone { width:160px; height:220px; } .fonfix-home-device-grid,.fonfix-home-repair-grid,.fonfix-home-shop-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; } .fonfix-home-devices,.fonfix-home-repairs,.fonfix-home-locations { padding:36px 18px; } .fonfix-home-section-heading h2,.fonfix-home-options h2 { font-size:25px; } .fonfix-home-options { grid-template-columns:1fr; margin:20px 18px; padding:22px; } .fonfix-repair-cart-layout { grid-template-columns:1fr; gap:18px; } .fonfix-cart-repair-item { grid-template-columns:64px 1fr; gap:11px; padding:14px; } .fonfix-cart-thumb { width:64px; height:64px; } .fonfix-cart-repair-item>b { grid-column:2; } .fonfix-cart-mode-grid { grid-template-columns:1fr; } .fonfix-cart-mode-grid button { min-height:90px; } .fonfix-cart-store-grid { grid-template-columns:1fr; } .fonfix-cart-contact-grid { grid-template-columns:1fr; } .fonfix-cart-contact-grid .repair-flow-label:last-child { grid-column:auto; } .fonfix-cart-actions { flex-direction:column-reverse; } .fonfix-cart-actions>a,.fonfix-cart-actions>button { width:100%; box-sizing:border-box; } }

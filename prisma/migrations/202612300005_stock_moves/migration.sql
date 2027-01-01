@@ -1,0 +1,1 @@
+CREATE TABLE "StockTransfer" ("id" TEXT PRIMARY KEY,"source" INT NOT NULL,"destination" INT NOT NULL,"units" INT NOT NULL CHECK ("units">0),"adminId" INT NOT NULL,"createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP);

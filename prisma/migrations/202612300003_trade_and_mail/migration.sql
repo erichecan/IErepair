@@ -1,0 +1,3 @@
+CREATE TABLE "TradeAssessment" ("reference" TEXT PRIMARY KEY,"merchantId" INT NOT NULL REFERENCES "Merchant"("id"),"model" TEXT NOT NULL,"storage" TEXT NOT NULL,"condition" TEXT NOT NULL,"battery" INT NOT NULL,"estimateCents" INT NOT NULL,"email" TEXT NOT NULL,"settlement" TEXT NOT NULL,"imei" TEXT,"status" TEXT NOT NULL DEFAULT 'requested',"expiresAt" TIMESTAMP(3) NOT NULL,"createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP);
+CREATE INDEX "TradeAssessment_merchantId_status_idx" ON "TradeAssessment"("merchantId","status");
+CREATE TABLE "OrderNotice" ("id" SERIAL PRIMARY KEY,"reference" TEXT NOT NULL,"stage" TEXT NOT NULL,"sentAt" TIMESTAMP(3),"createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,UNIQUE("reference","stage"));

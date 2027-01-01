@@ -1,0 +1,1 @@
+ALTER TABLE "ShopOrder" ADD COLUMN "deliveryAddress" TEXT, ADD COLUMN "deliveryCents" INTEGER NOT NULL DEFAULT 0, ADD COLUMN "payment" TEXT NOT NULL DEFAULT 'unpaid', ADD COLUMN "paymentSession" TEXT;

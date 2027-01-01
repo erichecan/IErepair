@@ -1,16 +1,14 @@
 import type { Metadata } from "next";
-import { Manrope } from "next/font/google";
-import "./globals.css";
 
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
-  display: "swap",
-});
+import "./globals.css";
+import "./retail.css";
 
 export const metadata: Metadata = {
-  title: "IERepair — Ireland's Phone Repair & Accessories Platform",
-  description: "Find phone repair services and accessories near you across Ireland. Screen replacement, battery replacement, cases, chargers and more.",
+  title: "Fonfix — Phone and Device Repairs",
+  applicationName: "Fonfix",
+  icons: { icon: "/fonfix-mark.svg" },
+  description:
+    "Phone, tablet, laptop and wearable repairs with Fonfix repair centres in Ireland.",
 };
 
 export default function RootLayout({
@@ -19,7 +17,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={manrope.className}>
+    <html lang="en-IE">
       <body>{children}</body>
     </html>
   );
