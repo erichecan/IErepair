@@ -1586,3 +1586,79 @@ body:has(.retail-header) .fonfix-repairs-landing {
 .fonfix-repairs-landing .repairs-warranty-inner>div>small {
   color:var(--ie-muted);
 }
+
+/* Use the TICTECH palette across the repair booking wizard as well. */
+body:has(.retail-header) .fonfix-repair-page {
+  color: var(--ie-ink);
+  background: var(--ie-white);
+}
+body:has(.retail-header) .fonfix-repair-page .fonfix-booking-hero {
+  background: var(--ie-canvas);
+}
+body:has(.retail-header) .fonfix-repair-page .fonfix-booking-hero h1,
+body:has(.retail-header) .fonfix-repair-page .fonfix-booking-faq h2,
+body:has(.retail-header) .fonfix-repair-page .repair-flow-step h2,
+body:has(.retail-header) .fonfix-repair-page .repair-flow-step h3 {
+  color: var(--ie-ink);
+}
+body:has(.retail-header) .fonfix-repair-page .repair-eyebrow,
+body:has(.retail-header) .fonfix-repair-page .repair-calendar-trigger > span,
+body:has(.retail-header) .fonfix-repair-page .repair-fault-card strong,
+body:has(.retail-header) .fonfix-repair-page .repair-flow-terms a,
+body:has(.retail-header) .fonfix-repair-page .repair-help-grid a {
+  color: var(--ie-brand-blue);
+}
+body:has(.retail-header) .fonfix-repair-page .repair-flow-progress .active i,
+body:has(.retail-header) .fonfix-repair-page .repair-flow-progress .complete i,
+body:has(.retail-header) .fonfix-repair-page .repair-calendar-grid > button.selected,
+body:has(.retail-header) .fonfix-repair-page .repair-flow-actions .repair-primary-action,
+body:has(.retail-header) .fonfix-repair-page .repair-primary-action {
+  color: var(--ie-white);
+  background: var(--ie-brand-blue);
+}
+body:has(.retail-header) .fonfix-repair-page .repair-category-tabs button.selected,
+body:has(.retail-header) .fonfix-repair-page .repair-brand-grid button.selected,
+body:has(.retail-header) .fonfix-repair-page .repair-choice-grid button.selected,
+body:has(.retail-header) .fonfix-repair-page .repair-model-grid button.selected,
+body:has(.retail-header) .fonfix-repair-page .repair-time-grid button.selected,
+body:has(.retail-header) .fonfix-repair-page .repair-fault-card.selected,
+body:has(.retail-header) .fonfix-repair-page .repair-mode-grid button.selected,
+body:has(.retail-header) .fonfix-repair-page .repair-shop-choice-grid button.selected {
+  border-color: var(--ie-brand-blue);
+  background: var(--ie-blue-soft);
+}
+body:has(.retail-header) .fonfix-repair-page .repair-category-tabs button.selected,
+body:has(.retail-header) .fonfix-repair-page .repair-brand-grid button.selected {
+  border-width: 2px;
+}
+body:has(.retail-header) .fonfix-repair-page .repair-category-tabs button.selected,
+body:has(.retail-header) .fonfix-repair-page .repair-brand-grid button.selected,
+body:has(.retail-header) .fonfix-repair-page .repair-flow-progress .active {
+  color: var(--ie-ink);
+}
+body:has(.retail-header) .fonfix-repair-page .repair-category-tabs button:hover,
+body:has(.retail-header) .fonfix-repair-page .repair-brand-grid button:hover,
+body:has(.retail-header) .fonfix-repair-page .repair-calendar-grid > button:hover:not(:disabled) {
+  border-color: var(--ie-brand-blue);
+}
+body:has(.retail-header) .fonfix-repair-page .repair-calendar-grid > button:hover:not(:disabled) {
+  background: var(--ie-blue-soft);
+}
+body:has(.retail-header) .fonfix-repair-page .repair-help-grid article > span {
+  color: var(--ie-brand-blue);
+  background: var(--ie-blue-soft);
+}
+body:has(.retail-header) .fonfix-repair-page .repair-flow-notice {
+  border-left-color: var(--ie-brand-yellow);
+  background: #fff8df;
+  color: var(--ie-ink) !important;
+}
+body:has(.retail-header) .fonfix-repair-page .repair-flow-card,
+body:has(.retail-header) .fonfix-repair-page .repair-flow-success,
+body:has(.retail-header) .fonfix-repair-page .repair-help-grid article {
+  border-color: var(--ie-border);
+}
+body:has(.retail-header) .fonfix-repair-page .repair-flow-summary {
+  border-color: var(--ie-border);
+  background: var(--ie-canvas);
+}

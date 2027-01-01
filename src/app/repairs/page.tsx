@@ -75,7 +75,7 @@ export default async function Repairs() {
             <h1>Ireland’s leading<br />repair specialist<span>.</span></h1>
             <p>Expert repairs for phones, tablets and smartwatches. Arrange a collection or book an in-store repair. Genuine parts. Warranty protected.</p>
             <div className="repairs-hero-actions">
-              <Link href="/repair/booking?mode=nationwide_collection">Book a Collection Repair <b>→</b></Link>
+              <Link href="/repair/booking">Book a Collection Repair <b>→</b></Link>
               <Link className="dark" href="/repair/booking?mode=in_store">Book an In-Store Repair <b>→</b></Link>
             </div>
             <div className="repairs-hero-points"><span>Fast turnaround</span><span>Genuine parts</span><span>Warranty safe</span></div>
