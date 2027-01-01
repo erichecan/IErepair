@@ -1662,3 +1662,8 @@ body:has(.retail-header) .fonfix-repair-page .repair-flow-summary {
   border-color: var(--ie-border);
   background: var(--ie-canvas);
 }
+body:has(.retail-header) .fonfix-repair-page .repair-flow-progress > div:not(:last-child)::after {
+  left: 138px;
+  right: 0;
+  transform: translateX(11px);
+}
