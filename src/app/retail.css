@@ -1257,11 +1257,170 @@ body:has(.retail-header) {
   outline: 3px solid var(--ie-brand-cyan);
   outline-offset: 2px;
 }
+.home-storefront {
+  padding-top: 0 !important;
+}
+.home-campaign {
+  display: block;
+  width: 100vw;
+  margin: 0 calc((100% - 100vw) / 2) 20px;
+  text-decoration: none;
+}
+.home-storefront > .showcase {
+  margin: 0 0 14px;
+}
+.home-storefront > .promise-strip {
+  justify-content: center;
+  background: transparent;
+  padding: 0 10px 24px;
+  border-radius: 0;
+  font-size: 13px;
+  font-weight: 700;
+}
+.home-store-band {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 18px;
+  align-items: center;
+  margin: 0 0 30px;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--ie-ink);
+  color: var(--ie-white);
+}
+.home-store-intro h2 {
+  margin: 0 0 4px;
+  color: inherit;
+  font-size: 22px;
+  line-height: 1.2;
+}
+.home-store-intro a {
+  color: inherit;
+  font-size: 13px;
+}
+.home-store-band .shop-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+}
+.home-store-band .location-card {
+  min-height: 108px;
+  padding: 12px;
+  border: 0;
+  border-radius: 12px;
+  color: var(--ie-ink);
+  background: white;
+  font-size: 12px;
+}
+.home-store-band .location-card h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+}
+.home-store-band .location-card p {
+  margin: 3px 0;
+}
+.home-store-band .location-card > a {
+  margin: 3px 8px 0 0;
+}
+.home-categories h2,
+.home-collection h2 {
+  margin: 0 0 16px;
+  font-size: clamp(25px, 3vw, 32px);
+  letter-spacing: -.035em;
+  line-height: 1.2;
+}
+.home-categories .tiles {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 30px;
+}
+.home-categories .tiles a {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px;
+  color: var(--ie-ink);
+}
+.home-categories .tiles img,
+.home-category-placeholder {
+  width: 100%;
+  height: 116px;
+  object-fit: contain;
+}
+.home-category-placeholder {
+  display: grid;
+  place-items: center;
+  color: var(--ie-muted);
+  background: var(--ie-canvas);
+}
+.home-categories .tiles span:last-child {
+  font-size: 13px;
+  line-height: 1.25;
+}
+.home-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.home-section-heading a {
+  font-size: 14px;
+  font-weight: 700;
+}
+.home-collection .shop-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.home-service-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 36px;
+}
+.home-service-links a {
+  display: flex;
+  min-height: 170px;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 22px;
+  border: 1px solid var(--ie-border);
+  border-radius: 16px;
+  background: white;
+  color: var(--ie-ink);
+  text-decoration: none;
+}
+.home-service-links span {
+  color: var(--ie-muted);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+.home-service-links b {
+  max-width: 22ch;
+  font-size: 22px;
+  line-height: 1.2;
+}
+.home-service-links i {
+  color: var(--ie-brand-blue);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+}
 @media (max-width: 1060px) {
   .catalogue .shop-grid:not(:has(.location-card)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .repair-hero { grid-template-columns: 1fr; min-height: 0; }
 }
 @media (max-width: 720px) {
+  .home-store-band { grid-template-columns: 1fr; }
+  .home-store-band .shop-grid { grid-template-columns: 1fr; }
+  .home-categories .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .home-categories .tiles img,
+  .home-category-placeholder { height: 90px; }
+  .home-collection .shop-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-service-links { grid-template-columns: 1fr; }
   .shop-faq-list { grid-template-columns: 1fr; }
   .editorial-feature { grid-template-columns: 1fr; }
   .editorial-feature-image { min-height: 210px; order: -1; }
