@@ -1,6 +1,6 @@
 import Link from "next/link";
-import RepairSiteHeader from "@/components/repair-site-header";
-import RepairSiteFooter from "@/components/repair-site-footer";
+import ShopNav from "@/components/shop-nav";
+import ShopFooter from "@/components/shop-footer";
 import { prisma } from "@/lib/prisma";
 
 export const dynamic = "force-dynamic";
@@ -56,7 +56,7 @@ export default async function Repairs() {
 
   return (
     <>
-      <RepairSiteHeader />
+      <ShopNav />
       <main className="fonfix-repairs-landing">
         <section className="repairs-offer" aria-label="Repair offer">
           <div className="repairs-offer-inner">
@@ -146,7 +146,7 @@ export default async function Repairs() {
           </div>
         </section>
       </main>
-      <RepairSiteFooter />
+      <ShopFooter />
     </>
   );
 }
