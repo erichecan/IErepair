@@ -897,3 +897,7 @@ body {
   .repairs-warranty h2 { font-size:35px; }
   .repairs-warranty-inner>div>p { font-size:14px; }
 }
+
+.fonfix-header .fonfix-wordmark { font-size:25px; letter-spacing:-1.7px; }
+.fonfix-header .fonfix-wordmark span:after { top:-6px; bottom:auto; height:4px; border-top:3px solid #00c853; border-radius:70% 70% 0 0; background:transparent; transform:rotate(-5deg); }
+.fonfix-header-actions svg { display:block; width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
