@@ -537,7 +537,8 @@ body {
 .repair-brand-grid button { min-height:98px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; padding:12px; border:1px solid #e3e6ea; border-radius:14px; color:#101828; background:white; font:inherit; cursor:pointer; transition:border-color .16s,background .16s,transform .16s; }
 .repair-brand-grid button:hover { border-color:#00c853; transform:translateY(-1px); }
 .repair-brand-grid button.selected { border:2px solid #00c853; background:#eafff1; }
-.repair-brand-mark { display:grid; place-items:center; height:24px; min-width:24px; color:#475467; font-size:19px; font-weight:800; }
+.repair-brand-mark { display:grid; place-items:center; width:44px; height:44px; min-width:44px; color:#475467; font-size:19px; font-weight:800; }
+.repair-brand-mark img { display:block; width:40px; height:40px; object-fit:contain; }
 .repair-brand-grid strong { font-size:14px; }
 .repair-brand-grid small { color:#667085; font-size:11px; }
 .repair-flow-hint { margin:12px 0 0; color:#667085; font-size:12px; }
