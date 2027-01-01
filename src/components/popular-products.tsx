@@ -248,7 +248,7 @@ export default function PopularProducts() {
               {t.popularSubtitle}
             </p>
           </div>
-          <Link href="/search" className="view-all-link">
+          <Link href="/repair/search" className="view-all-link">
             {t.popularViewAll}
             <svg
               width="16"

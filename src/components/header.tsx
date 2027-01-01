@@ -42,32 +42,7 @@ export default function Header() {
             flexShrink: 0,
           }}
         >
-          <div
-            style={{
-              width: "34px",
-              height: "34px",
-              backgroundColor: "#1c3830",
-              borderRadius: "8px",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontWeight: 800,
-              fontSize: "15px",
-              color: "#17db66",
-            }}
-          >
-            IE
-          </div>
-          <span
-            style={{
-              fontWeight: 700,
-              fontSize: "17px",
-              color: "#1d1d1f",
-              letterSpacing: "-0.3px",
-            }}
-          >
-            IERepair
-          </span>
+          <img src="/tictech-logo.png" alt="TICTECH — Your local tech & vapes specialist" style={{ width: 190, height: "auto", objectFit: "contain" }} />
         </Link>
 
         {/* Nav links — desktop */}

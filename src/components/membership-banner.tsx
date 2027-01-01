@@ -73,7 +73,7 @@ export default function MembershipBanner() {
               }}
             >
               Join our membership plan and get free screen replacement, discounted
-              repairs, and priority service across all IERepair partner stores in
+              repairs, and priority service across all TICTECH partner stores in
               Ireland.
             </p>
 

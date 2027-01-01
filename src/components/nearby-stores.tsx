@@ -7,7 +7,7 @@ import { useConsumerT } from "@/lib/i18n/consumer";
 const stores = [
   {
     id: 1,
-    name: "IERepair Dublin City",
+    name: "TICTECH Dublin City",
     address: "14 Henry Street, Dublin 1",
     eircode: "D01 P2F3",
     distance: "0.4 km",
@@ -19,7 +19,7 @@ const stores = [
   },
   {
     id: 2,
-    name: "IERepair Cork",
+    name: "TICTECH Cork",
     address: "22 Oliver Plunkett St, Cork",
     eircode: "T12 YX44",
     distance: "1.2 km",
@@ -31,7 +31,7 @@ const stores = [
   },
   {
     id: 3,
-    name: "IERepair Galway",
+    name: "TICTECH Galway",
     address: "8 Shop Street, Galway",
     eircode: "H91 RV22",
     distance: "2.8 km",

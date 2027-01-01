@@ -11,13 +11,13 @@ export default function QuickLinks() {
   const services = [
     {
       label: t.qlScreenRepair,
-      href: "/search?q=screen+repair",
+      href: "/repair/search?q=screen+repair",
       image: "/fonfix/service-screen.png",
       icon: null,
     },
     {
       label: t.qlBatteryReplacement,
-      href: "/search?q=battery+replacement",
+      href: "/repair/search?q=battery+replacement",
       image: "/fonfix/service-battery.png",
       icon: null,
     },

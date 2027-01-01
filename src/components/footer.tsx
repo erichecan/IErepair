@@ -29,25 +29,7 @@ export default function Footer() {
                 marginBottom: "16px",
               }}
             >
-              <div
-                style={{
-                  width: "36px",
-                  height: "36px",
-                  backgroundColor: "#17db66",
-                  borderRadius: "8px",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  fontWeight: 800,
-                  fontSize: "16px",
-                  color: "#1c3830",
-                }}
-              >
-                IE
-              </div>
-              <span style={{ fontWeight: 700, fontSize: "18px", color: "#fff" }}>
-                IERepair
-              </span>
+              <img src="/tictech-logo.png" alt="TICTECH — Your local tech & vapes specialist" style={{ width: 205, height: "auto", objectFit: "contain", background: "#fff", borderRadius: 8, padding: 5 }} />
             </div>
             <p
               style={{
@@ -90,11 +72,11 @@ export default function Footer() {
             {
               title: t.footerServices,
               links: [
-                { label: "Screen Repair", href: "/search?q=screen+repair" },
-                { label: "Battery Replacement", href: "/search?q=battery" },
-                { label: "Charging Port Repair", href: "/search?q=charging+port" },
-                { label: "Camera Repair", href: "/search?q=camera" },
-                { label: "Data Recovery", href: "/search?q=data+recovery" },
+                { label: "Screen Repair", href: "/repair/search?q=screen+repair" },
+                { label: "Battery Replacement", href: "/repair/search?q=battery" },
+                { label: "Charging Port Repair", href: "/repair/search?q=charging+port" },
+                { label: "Camera Repair", href: "/repair/search?q=camera" },
+                { label: "Data Recovery", href: "/repair/search?q=data+recovery" },
               ],
             },
             {
@@ -110,7 +92,7 @@ export default function Footer() {
             {
               title: t.footerCompany,
               links: [
-                { label: "About IERepair", href: "/about" },
+                { label: "About TICTECH", href: "/about" },
                 { label: "Find a Store", href: "/stores" },
                 { label: "Membership Plans", href: "/membership" },
                 { label: "Partner with Us", href: "/partner" },

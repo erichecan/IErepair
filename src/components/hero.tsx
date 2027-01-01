@@ -15,7 +15,7 @@ export default function Hero() {
     const params = new URLSearchParams();
     if (keyword) params.set("q", keyword);
     if (eircode) params.set("eircode", eircode);
-    window.location.href = `/search?${params.toString()}`;
+    window.location.href = `/repair/search?${params.toString()}`;
   }
 
   return (
@@ -205,7 +205,7 @@ export default function Hero() {
               {t.heroTags.map((tag, i) => (
                 <span key={tag}>
                   <a
-                    href={`/search?q=${encodeURIComponent(tag)}`}
+                    href={`/repair/search?q=${encodeURIComponent(tag)}`}
                     style={{
                       color: "#555",
                       textDecoration: "underline",

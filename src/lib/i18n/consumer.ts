@@ -28,7 +28,7 @@ const translations = {
     footerServices: "Services",
     footerAccessories: "Accessories",
     footerCompany: "Company",
-    footerLegal: "© 2025 IERepair. All rights reserved.",
+    footerLegal: "© 2025 TICTECH. All rights reserved.",
     footerPrivacy: "Privacy Policy",
     footerTerms: "Terms of Service",
     footerCookies: "Cookie Policy",
@@ -57,7 +57,7 @@ const translations = {
     promoMemberTag: "Members Only",
     promoMemberTitle: "Free Screen Repair",
     promoMemberDesc:
-      "IERepair members get one free screen repair per year. Join today and save up to €150.",
+      "TICTECH members get one free screen repair per year. Join today and save up to €150.",
     promoMemberBtn: "Join Membership",
 
     // PopularProducts
@@ -68,7 +68,7 @@ const translations = {
     popularStores: " stores",
 
     // MembershipBanner
-    membershipTag: "IERepair Membership",
+    membershipTag: "TICTECH Membership",
     membershipTitle1: "Protect Your Phone.",
     membershipTitle2: "Save Every Year.",
     membershipCta: "Get Membership — From €9.99/mo",
@@ -185,7 +185,7 @@ const translations = {
     footerServices: "服务",
     footerAccessories: "配件",
     footerCompany: "公司",
-    footerLegal: "© 2025 IERepair. 保留所有权利。",
+    footerLegal: "© 2025 TICTECH. 保留所有权利。",
     footerPrivacy: "隐私政策",
     footerTerms: "服务条款",
     footerCookies: "Cookie政策",
@@ -212,7 +212,7 @@ const translations = {
     promoEnterpriseBtn: "了解详情",
     promoMemberTag: "会员专属",
     promoMemberTitle: "免费换屏",
-    promoMemberDesc: "IERepair会员每年享受一次免费换屏。立即加入，最高可省€150。",
+    promoMemberDesc: "TICTECH会员每年享受一次免费换屏。立即加入，最高可省€150。",
     promoMemberBtn: "加入会员",
 
     // PopularProducts
@@ -223,7 +223,7 @@ const translations = {
     popularStores: " 家门店",
 
     // MembershipBanner
-    membershipTag: "IERepair 会员",
+    membershipTag: "TICTECH 会员",
     membershipTitle1: "守护您的手机。",
     membershipTitle2: "每年省更多。",
     membershipCta: "立即加入 — 低至€9.99/月",
