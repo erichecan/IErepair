@@ -21,6 +21,7 @@ export async function POST(req: NextRequest) {
 
   if (!booking) return NextResponse.json({ error: "订单不存在" }, { status: 404 });
   if (booking.status !== "completed") return NextResponse.json({ error: "只有已完成的订单才能评价" }, { status: 400 });
+  if (booking.merchantId === null) return NextResponse.json({ error: "此订单没有可评价的维修门店" }, { status: 400 });
   if (booking.review) return NextResponse.json({ error: "该订单已评价过" }, { status: 400 });
 
   const review = await prisma.merchantReview.create({

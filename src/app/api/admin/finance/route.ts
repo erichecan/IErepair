@@ -49,7 +49,7 @@ export async function GET(req: NextRequest) {
 
   const platformCommission = totalRevenue * COMMISSION_RATE;
 
-  const merchantIds = merchantBreakdown.map((m) => m.merchantId);
+  const merchantIds = merchantBreakdown.flatMap((m) => m.merchantId === null ? [] : [m.merchantId]);
   const merchants = await prisma.merchant.findMany({
     where: { id: { in: merchantIds } },
     select: { id: true, name: true },
@@ -60,7 +60,7 @@ export async function GET(req: NextRequest) {
     const revenue = Number(m._sum.actualPrice ?? m._sum.quotedPrice ?? 0);
     return {
       merchantId: m.merchantId,
-      merchantName: merchantNameMap.get(m.merchantId) ?? "Unknown",
+      merchantName: m.merchantId === null ? "Unassigned" : merchantNameMap.get(m.merchantId) ?? "Unknown",
       completedBookings: m._count.id,
       revenue,
       commission: revenue * COMMISSION_RATE,
