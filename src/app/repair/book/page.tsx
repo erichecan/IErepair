@@ -1,4 +1,15 @@
-import FonfixHomePage from "@/components/fonfix-home-page";
-export const dynamic = "force-dynamic";
-export async function generateMetadata() { return { title: "Fonfix | Phone and device repairs in Ireland", description: "Book a phone, tablet, laptop, wearable or e-scooter repair with Fonfix." }; }
-export default function RepairBookHomePage() { return <FonfixHomePage />; }
+import { redirect } from "next/navigation";
+
+export default async function RepairBookRedirect({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
+  const query = new URLSearchParams();
+  for (const [key, value] of Object.entries(await searchParams)) {
+    if (typeof value === "string") query.set(key, value);
+    else if (Array.isArray(value)) for (const entry of value) query.append(key, entry);
+  }
+  const suffix = query.toString();
+  redirect(`/repair/booking${suffix ? `?${suffix}` : ""}`);
+}

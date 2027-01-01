@@ -65,7 +65,7 @@ export default async function Repairs() {
               <h2>Save up to <strong>10%</strong> on repairs.</h2>
               <p>Book online today and save on selected repairs.</p>
             </div>
-            <Link href="/repair/book">Book a Repair <span>→</span></Link>
+            <Link href="/repair/booking">Book a Repair <span>→</span></Link>
           </div>
         </section>
 
@@ -75,8 +75,8 @@ export default async function Repairs() {
             <h1>Ireland’s leading<br />repair specialist<span>.</span></h1>
             <p>Expert repairs for phones, tablets and smartwatches. Arrange a collection or book an in-store repair. Genuine parts. Warranty protected.</p>
             <div className="repairs-hero-actions">
-              <Link href="/repair/book">Book a Collection Repair <b>→</b></Link>
-              <Link className="dark" href="/repair/book?mode=in_store">Book an In-Store Repair <b>→</b></Link>
+              <Link href="/repair/booking?mode=nationwide_collection">Book a Collection Repair <b>→</b></Link>
+              <Link className="dark" href="/repair/booking?mode=in_store">Book an In-Store Repair <b>→</b></Link>
             </div>
             <div className="repairs-hero-points"><span>Fast turnaround</span><span>Genuine parts</span><span>Warranty safe</span></div>
           </div>
@@ -98,16 +98,16 @@ export default async function Repairs() {
         <section className="repairs-devices">
           <header className="repairs-section-heading">
             <div><span className="repair-eyebrow">WE REPAIR</span><h2>All major devices<span>.</span></h2></div>
-            <Link href="/repair/book">View all repairs <b>→</b></Link>
+            <Link href="/repair/booking">View all repairs <b>→</b></Link>
           </header>
           <div className="repairs-device-grid">
             {devices.map((device) => (
               <article key={device.name}>
-                <Link className="repairs-device-image" href={`/repair/book?device=${device.device}`} aria-label={`Book a ${device.name.toLowerCase()} repair`}>
+                <Link className="repairs-device-image" href={`/repair/booking?device=${device.device}`} aria-label={`Book a ${device.name.toLowerCase()} repair`}>
                   <img src={device.image} alt={device.alt} />
                 </Link>
                 <h3>{device.name}</h3>
-                <Link className="repairs-pill-link" href={`/repair/book?device=${device.device}`}>Book a Repair</Link>
+                <Link className="repairs-pill-link" href={`/repair/booking?device=${device.device}`}>Book a Repair</Link>
               </article>
             ))}
           </div>
@@ -125,7 +125,7 @@ export default async function Repairs() {
                 <div className="repairs-location-body">
                   <h3><span aria-hidden="true">●</span>{name}</h3>
                   <p>{shop.address || address}</p>
-                  <Link href={`/repair/book?mode=in_store&merchantId=${shop.id}`}>Book {name.split(" ")[0]} <b>→</b></Link>
+                  <Link href={`/repair/booking?mode=in_store&merchantId=${shop.id}`}>Book {name.split(" ")[0]} <b>→</b></Link>
                 </div>
               </article>
             ))}
