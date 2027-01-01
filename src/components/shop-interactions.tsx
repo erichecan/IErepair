@@ -5,49 +5,61 @@ import type { ShopItem } from "@/lib/shop";
 
 const slides = [
   [
+    "Local shops",
+    "Not just a website.",
+    "A shop near you.",
+    "New and used phones, tablets and laptops with warranty. Walk in and hold it in your hand first.",
+    "Find a shop near you",
+    "/stores",
+  ],
+  [
     "Trade in",
-    "Give your old phone",
-    "a new purpose.",
-    "Get an estimate in minutes and bring your phone to your local shop for a final valuation.",
+    "Trade in your old phone.",
+    "Get a great price.",
+    "Bring your old phone to your local shop and get a trade-in valuation from our team.",
     "Value my phone",
     "/trade-in",
   ],
   [
-    "In-store service",
-    "Cracked screen?",
-    "Let’s fix it.",
-    "Choose a device and a repair, then request a time at your preferred shop.",
-    "Book a repair",
-    "/repair/booking",
+    "New year sale",
+    "New year.",
+    "New tech.",
+    "Explore the latest phone offers and find a great deal at your local TICTECH shop.",
+    "Shop the sale",
+    "/deals",
   ],
   [
-    "Local collection",
-    "Find your tech",
-    "close to home.",
-    "Check availability at your local shop before you travel.",
-    "Find your shop",
-    "/stores",
+    "Checked & tested",
+    "Checked. Tested.",
+    "Ready to go.",
+    "Shop quality phones and laptops that have been checked and tested before sale.",
+    "Shop checked tech",
+    "/phones",
   ],
 ];
-export function Showcase({ photo, content = {} }: { photo?: string; content?: { title?: string; subtitle?: string; imageUrl?: string; ctaText?: string; ctaUrl?: string } }) {
+export function Showcase({ images = [], photos = [] }: { images?: string[]; photos?: string[] }) {
   const [index, setIndex] = useState(0);
   const [tag, defaultTitle, accent, defaultDescription, defaultAction, defaultPath] = slides[index];
-  const title = index === 0 ? (content.title || defaultTitle) : defaultTitle;
-  const description = index === 0 ? (content.subtitle || defaultDescription) : defaultDescription;
-  const action = index === 0 ? (content.ctaText || defaultAction) : defaultAction;
-  const path = index === 0 && content.ctaUrl && (content.ctaUrl.startsWith("/") || content.ctaUrl.startsWith("https://")) ? content.ctaUrl : defaultPath;
-  const image = index === 0 ? content.imageUrl : index === 2 ? photo : undefined;
+  const title = defaultTitle;
+  const description = defaultDescription;
+  const action = defaultAction;
+  const path = defaultPath;
   return (
-    <section className="showcase">
+    <section className={`showcase${index === 0 ? " showcase-local" : ""}`}>
+      {index > 0 && images[index - 1] && <img className="showcase-background" src={images[index - 1]} alt="" aria-hidden="true" />}
       <div aria-live="polite">
         <small>{tag}</small>
-        <h1>{index === 0 && content.title ? title : <>{title} <em>{accent}</em></>}</h1>
+        <h1>{title} <em>{accent}</em></h1>
         <p>{description}</p>
         <Link href={path}>{action} ↗</Link>
       </div>
-      {image ? (
-        <img className="shop-photo" src={image} alt={index === 0 ? title : "Shop exterior"} />
-      ) : (
+      {index === 0 && photos.length >= 3 ? (
+        <div className="shop-photo-collage" aria-label="TICTECH local shop exteriors">
+          {photos.slice(0, 3).map((src, photoIndex) => (
+            <img key={src} src={src} alt={`TICTECH shop ${photoIndex + 1}`} />
+          ))}
+        </div>
+      ) : index > 0 && !images[index - 1] ? (
         <div className="handsets" aria-hidden>
           <div className="handset rear">
             <i />
@@ -58,11 +70,11 @@ export function Showcase({ photo, content = {} }: { photo?: string; content?: { 
             <i />
           </div>
         </div>
-      )}
+      ) : null}
       <div className="slide-controls">
         <button
           aria-label="Previous slide"
-          onClick={() => setIndex((index + 2) % 3)}
+          onClick={() => setIndex((index + slides.length - 1) % slides.length)}
         >
           ←
         </button>
@@ -76,7 +88,7 @@ export function Showcase({ photo, content = {} }: { photo?: string; content?: { 
         ))}
         <button
           aria-label="Next slide"
-          onClick={() => setIndex((index + 1) % 3)}
+          onClick={() => setIndex((index + 1) % slides.length)}
         >
           →
         </button>

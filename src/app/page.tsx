@@ -74,23 +74,34 @@ export default async function HomePage() {
         </Link>
 
         <Showcase
-          content={{
-            title: content("home.hero.title"),
-            subtitle: content("home.hero.subtitle"),
-            imageUrl: content("home.hero.imageUrl"),
-            ctaText: content("home.hero.ctaText"),
-            ctaUrl: content("home.hero.ctaUrl"),
-          }}
+          images={[
+            "/images/home-hero/trade-in.png",
+            "/images/home-hero/new-year-sale.png",
+            "/images/home-hero/checked-tested.png",
+          ]}
+          photos={[
+            "/shops/tictech-storefront.jpg",
+            "/shops/tictech-storefront-2.jpg",
+            "/shops/tictech-storefront-3.png",
+          ]}
         />
 
         <Promises />
 
         <section className="home-store-band">
           <div className="home-store-intro">
-            <h2>Visit a local shop</h2>
-            <Link href="/stores">Hours &amp; directions →</Link>
+            <span>LOCAL IRISH SHOPS</span>
+            <h2>Your local Irish shop, just down the road.</h2>
+            <Link href="/stores">All shops and hours →</Link>
           </div>
-          <Locations />
+          <Locations
+            variant="home"
+            photos={[
+              "/shops/tictech-storefront.jpg",
+              "/shops/tictech-storefront-2.jpg",
+              "/shops/tictech-storefront-3.png",
+            ]}
+          />
         </section>
 
         <section className="home-categories" aria-labelledby="home-categories-title">
