@@ -11,14 +11,14 @@ export default async function ShopFooter() {
   const email = value("footer.email", "");
   const columns: { title: string; links: [string, string][] }[] = [
     { title: "Shop", links: [["Phones", "/phones"], ["Accessories", "/accessories"], ["Audio & gifts", "/collections/electronic-gifts"], ["Offers", "/deals"]] },
-    { title: "Our shops", links: [["Find a shop", "/shops"], ["Repairs", "/repairs"], ["Trade in", "/trade-in"], ["Contact", "/contact"]] },
+    { title: "Our shops", links: [["Find a shop", "/stores"], ["Repairs", "/repairs"], ["Trade in", "/trade-in"], ["Contact", "/contact"]] },
     { title: "Help", links: [["Track order", "/order?track=1"], ["Delivery & collection", "/info/delivery"], ["Returns", "/info/returns"], ["Warranty", "/info/warranty"]] },
     { title: "Explore", links: [["Buying guides", "/blog"], ["Student offers", "/students"], ["Business", "/help/business"], ["Aftercare", "/help/aftercare"]] },
   ];
   return (
     <footer className="retail-footer">
       <div className="retail-footer-shops">
-        <div><small>LOCAL IRISH SHOPS</small><h2>{footerText || "Help from a real local team."}</h2>{phone && <a href={`tel:${phone}`}>{phone}</a>}{email && <a href={`mailto:${email}`}>{email}</a>}<Link href="/shops">Find your nearest shop →</Link></div>
+        <div><small>LOCAL IRISH SHOPS</small><h2>{footerText || "Help from a real local team."}</h2>{phone && <a href={`tel:${phone}`}>{phone}</a>}{email && <a href={`mailto:${email}`}>{email}</a>}<Link href="/stores">Find your nearest shop →</Link></div>
         <div className="retail-footer-benefits"><span>Free local collection</span><span>Secure checkout</span><span>Repair support</span></div>
       </div>
       <div className="retail-footer-columns">

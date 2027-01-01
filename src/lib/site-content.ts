@@ -13,7 +13,7 @@ export async function getSiteContentMap(keys: string[]) {
 
 export function contentPaths(key: string) {
   if (key.startsWith("home.")) return ["/"];
-  if (key.startsWith("footer.")) return ["/", "/shops", "/contact"];
+  if (key.startsWith("footer.")) return ["/", "/stores", "/contact"];
   if (key.startsWith("seo.home.")) return ["/"];
   if (key.startsWith("seo.accessories.")) return ["/accessories"];
   if (key.startsWith("seo.phones.")) return ["/phones"];

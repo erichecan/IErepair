@@ -26,7 +26,7 @@ const slides = [
     "close to home.",
     "Check availability at your local shop before you travel.",
     "Find your shop",
-    "/shops",
+    "/stores",
   ],
 ];
 export function Showcase({ photo, content = {} }: { photo?: string; content?: { title?: string; subtitle?: string; imageUrl?: string; ctaText?: string; ctaUrl?: string } }) {

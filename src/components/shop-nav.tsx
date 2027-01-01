@@ -62,7 +62,7 @@ export default async function ShopNav() {
                   ))}
                 </div>
               ))}
-              <Link href="/shops">Find your collection shop →</Link>
+              <Link href="/stores">Find your collection shop →</Link>
             </section>
           </details>
           <nav>
@@ -70,7 +70,7 @@ export default async function ShopNav() {
               ["Phones", "/phones"],
               ["Accessories", "/accessories"],
               ["Repairs", "/repairs"],
-              ["Stores", "/shops"],
+              ["Stores", "/stores"],
               ["Sell", "/trade-in"],
             ].map(([label, path]) => (
               <Link key={path} href={path}>

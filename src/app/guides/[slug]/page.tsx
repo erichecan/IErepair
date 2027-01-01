@@ -48,7 +48,7 @@ export default async function Guide(props: Props) {
         <header><span className="repair-eyebrow">BUYING GUIDE</span><h1>{g.title}</h1><p className="editorial-article-lede">{g.answer}</p></header>
         <div className="editorial-article-body"><h2>What to check</h2><p>{g.detail}</p><h2>Before you order</h2><p>Compare the exact item details with your device. If compatibility or stock is unclear, contact the selected shop for confirmation before travelling.</p></div>
         {product && <aside className="editorial-product-card">{product.image && <img src={product.image} alt={product.name} />}<div><span>RELATED PRODUCT</span><h2>{product.name}</h2><p>{productOffers.length ? `From ${money(Math.min(...productOffers.map((offer) => offer.cents)))}` : "Check local availability"}</p><Link href={`/accessories/${encodeURIComponent(product.sku)}`}>View product details →</Link></div></aside>}
-        <aside className="editorial-help"><div><h2>Need a second opinion?</h2><p>Ask a local TICTECH shop to check fit and availability.</p></div><Link href="/shops">Find a shop →</Link></aside>
+        <aside className="editorial-help"><div><h2>Need a second opinion?</h2><p>Ask a local TICTECH shop to check fit and availability.</p></div><Link href="/stores">Find a shop →</Link></aside>
         <nav className="editorial-related"><h2>More buying guides</h2>{guides.filter((item) => item.slug !== g.slug).map((item) => <Link key={item.slug} href={`/guides/${item.slug}`}>{item.title} →</Link>)}</nav>
       </article>
       </main>

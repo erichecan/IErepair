@@ -1,2 +1,2 @@
 import { redirect } from "next/navigation";
-export default function LegacyLocations() { redirect("/shops"); }
+export default function LegacyLocations() { redirect("/stores"); }

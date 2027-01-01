@@ -37,7 +37,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/info/returns",
     "/info/warranty",
     "/repairs",
-    "/shops",
+    "/stores",
     ...items.map((p) => "/accessories/" + encodeURIComponent(p.sku)),
     ...new Set(
       items.map((p) => "/collections/" + encodeURIComponent(p.categorySlug)),

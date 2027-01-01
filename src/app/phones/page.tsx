@@ -100,7 +100,7 @@ export default async function Phones({
           {Array.from({ length: pages }, (_, index) => index + 1).map((page) => <Link key={page} aria-current={page === current ? "page" : undefined} href={href(params, { page: String(page) })}>{page}</Link>)}
           {current < pages && <Link href={href(params, { page: String(current + 1) })}>Next →</Link>}
         </nav>}
-        <section className="phone-catalogue-help"><h2>Need help choosing?</h2><p>Check stock and collection options on each product, or speak to a local shop before ordering.</p><Link href="/shops">View local shops →</Link></section>
+        <section className="phone-catalogue-help"><h2>Need help choosing?</h2><p>Check stock and collection options on each product, or speak to a local shop before ordering.</p><Link href="/stores">View local shops →</Link></section>
       </main>
       <ShopFooter />
     </>
