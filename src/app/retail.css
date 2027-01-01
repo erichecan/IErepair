@@ -1459,3 +1459,130 @@ body:has(.retail-header) {
   .repair-booking-form-section .repair-section-heading { padding: 0 6px; }
   .repair-trust-line { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 }
+
+/* TICTECH retail palette for the repairs landing page. */
+body:has(.retail-header) .fonfix-repairs-landing {
+  color:var(--ie-ink);
+  background:#fff;
+  font-family:Arial,Helvetica,sans-serif;
+}
+.fonfix-repairs-landing .repairs-offer {
+  background:#fff8e2;
+  border-color:var(--ie-border);
+}
+.fonfix-repairs-landing .repairs-offer-badge {
+  background:var(--ie-brand-yellow);
+  color:var(--ie-ink);
+}
+.fonfix-repairs-landing .repairs-offer-copy h2 strong,
+.fonfix-repairs-landing .repairs-hero-copy>.repair-eyebrow,
+.fonfix-repairs-landing .repairs-section-heading .repair-eyebrow,
+.fonfix-repairs-landing .repairs-warranty .repair-eyebrow {
+  color:var(--ie-brand-blue);
+}
+.fonfix-repairs-landing .repairs-offer-inner>a,
+.fonfix-repairs-landing .repairs-hero-actions a,
+.fonfix-repairs-landing .repairs-location-body>a,
+.fonfix-repairs-landing .repairs-warranty-inner>div>a {
+  border-radius:10px;
+  background:var(--ie-brand-blue);
+  color:var(--ie-white);
+}
+.fonfix-repairs-landing .repairs-offer-inner>a:hover,
+.fonfix-repairs-landing .repairs-hero-actions a:hover,
+.fonfix-repairs-landing .repairs-location-body>a:hover,
+.fonfix-repairs-landing .repairs-warranty-inner>div>a:hover {
+  background:var(--ie-blue-hover);
+}
+.fonfix-repairs-landing .repairs-hero {
+  background:var(--ie-canvas);
+}
+.fonfix-repairs-landing .repairs-hero:before,
+.fonfix-repairs-landing .repairs-hero:after {
+  background:#eaf1f5;
+}
+.fonfix-repairs-landing .repairs-hero h1,
+.fonfix-repairs-landing .repairs-section-heading h2,
+.fonfix-repairs-landing .repairs-warranty h2,
+.fonfix-repairs-landing .repairs-trust h2,
+.fonfix-repairs-landing .repairs-device-grid h3,
+.fonfix-repairs-landing .repairs-location-body h3 {
+  color:var(--ie-ink);
+}
+.fonfix-repairs-landing .repairs-hero h1 span,
+.fonfix-repairs-landing .repairs-section-heading h2 span,
+.fonfix-repairs-landing .repairs-warranty h2 span,
+.fonfix-repairs-landing .repairs-location-body h3 span {
+  color:var(--ie-brand-blue);
+}
+.fonfix-repairs-landing .repairs-hero-copy>p,
+.fonfix-repairs-landing .repairs-offer-copy p,
+.fonfix-repairs-landing .repairs-hero-points,
+.fonfix-repairs-landing .repairs-trust p,
+.fonfix-repairs-landing .repairs-section-heading p,
+.fonfix-repairs-landing .repairs-location-body p,
+.fonfix-repairs-landing .repairs-warranty-inner>div>p {
+  color:var(--ie-muted);
+}
+.fonfix-repairs-landing .repairs-hero-actions a.dark {
+  background:var(--ie-ink);
+}
+.fonfix-repairs-landing .repairs-hero-points span:before,
+.fonfix-repairs-landing .repairs-warranty-inner li:before {
+  background:var(--ie-brand-blue);
+}
+.fonfix-repairs-landing .repairs-trust article+article {
+  border-color:var(--ie-border);
+}
+.fonfix-repairs-landing .repairs-trust svg {
+  stroke:var(--ie-brand-blue);
+}
+.fonfix-repairs-landing .repairs-rating-icon {
+  color:var(--ie-brand-yellow);
+}
+.fonfix-repairs-landing .repairs-rating-icon b {
+  color:var(--ie-brand-blue);
+}
+.fonfix-repairs-landing .repairs-trust,
+.fonfix-repairs-landing .repairs-location-grid article {
+  border-color:var(--ie-border);
+}
+.fonfix-repairs-landing .repairs-device-image {
+  border:1px solid var(--ie-border);
+  background:var(--ie-canvas);
+}
+.fonfix-repairs-landing .repairs-pill-link {
+  border-radius:10px;
+  color:var(--ie-white);
+  background:var(--ie-brand-blue);
+}
+.fonfix-repairs-landing .repairs-section-heading>a {
+  color:var(--ie-ink);
+}
+.fonfix-repairs-landing .repairs-location-grid article {
+  border-radius:12px;
+  box-shadow:0 4px 14px #001e6010;
+}
+.fonfix-repairs-landing .repairs-location-placeholder {
+  color:var(--ie-brand-blue);
+  background:var(--ie-blue-soft);
+}
+.fonfix-repairs-landing .repairs-warranty {
+  background:var(--ie-blue-soft);
+  border-color:var(--ie-border);
+}
+.fonfix-repairs-landing .repairs-warranty-mark {
+  border-color:var(--ie-border);
+}
+.fonfix-repairs-landing .repairs-warranty-mark svg {
+  stroke:var(--ie-brand-blue);
+}
+.fonfix-repairs-landing .repairs-warranty-inner>div>p b {
+  color:var(--ie-ink);
+}
+.fonfix-repairs-landing .repairs-warranty-inner li {
+  color:var(--ie-muted);
+}
+.fonfix-repairs-landing .repairs-warranty-inner>div>small {
+  color:var(--ie-muted);
+}
