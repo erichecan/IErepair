@@ -47,6 +47,10 @@ export default async function Collection({ params, searchParams }: Props) {
   if (repairCollections[category]) return RepairCollection({ slug: category, page: Number((await searchParams).page) || 1 });
   const allProducts = await shopItems();
   const products = allProducts.filter((product) => product.categorySlug === category);
+  if (!products.length && (category === "tablets" || category === "laptops")) {
+    const title = category === "tablets" ? "Tablets" : "Laptops";
+    return <><ShopNav /><main className="local-shop catalogue"><Link href="/">Home</Link> / Shop<h1>{title}</h1><p>No {title.toLowerCase()} are currently listed.</p></main><ShopFooter /></>;
+  }
   if (!products.length) notFound();
   const heading = products[0].category;
   return <><ShopNav /><main className="local-shop catalogue"><Link href="/">Home</Link> / Shop<h1>{heading}</h1><p>Compare shop prices and collection availability.</p><div className="catalogue-toolbar"><span>{products.length} real product listings</span><Link href="/accessories">Browse all accessories →</Link></div><Cards items={products} /><h2>Collect by shop</h2>{[...discoveryPages(products)].map(([slug, product]) => <p key={slug}><Link href={`/local/${slug}`}>{product.title} →</Link></p>)}<ShopFAQ category={products[0].category} /><Locations /></main><ShopFooter /></>;

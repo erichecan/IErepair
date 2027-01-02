@@ -147,9 +147,11 @@ export function BasketDrawer() {
     <>
       <button
         className="basket-icon"
+        aria-label="Cart"
         onClick={() => window.dispatchEvent(new Event("ie-add"))}
       >
-        Basket · {count}
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.5L22 8H6" /><circle cx="10" cy="20" r="1" /><circle cx="18" cy="20" r="1" /></svg>
+        <span>{count}</span>
       </button>
       <dialog
         className="cart-drawer"
