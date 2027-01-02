@@ -19,7 +19,7 @@
 |---|---|---|
 | R01 | 浏览器预约链路通过 | 最新回归 `artifacts/seo/r01-browser.log`：从故障页进入预约，确认 `mode=in_store`、`repairServiceId=18643`、`merchantId=1`，故障/门店均预选，page errors 为 0。截图 `artifacts/seo/r01-booking-chain.png`。 |
 | R02 | 管理员批次操作已补齐；当前版本类型检查和构建通过，完整 UI 生命周期需在有 SEO 表的隔离 DB 上重跑 | `src/app/admin/(protected)/seo/ReviewBatches.tsx` 有批次列表/创建、草稿编辑重评分、抽样、通过/驳回、发布和回退入口；`src/app/api/admin/seo/batches/route.ts` 与 `[id]/route.ts` 实现相应鉴权动作。发布同时要求 `SEO_RELEASE_ENABLED=true`、抽样、所有质量检查通过、抽样审核无驳回和 14 天间隔；详情页发布后读 live revision 正文/FAQ。CLI 发布也加同一环境开关。构建日志 `artifacts/seo/r03-admin-build.log`；旧版临时 DB 生命周期证据在 `artifacts/seo/r02-lifecycle.log`。这个执行环境没有可写本地 PG：Docker daemon 不可用，PostgreSQL `initdb` 被系统拒绝创建 SysV shared memory；生产库没有 SeoPage 表，所以没有对线上进行写验证。规则初稿未过 350 词时明确要求人工编辑，编辑后重评分，不绕过闸门。 |
-| R03 | 原清单 50 个预览页可打开；报价与预约字段逐条通过；不发布 | 本机 `/repairs/preview` 实际显示的 50 个 ID 与 `artifacts/seo/r03-first-batch/selection.json` 完全一致，50 个详情页 HTTP 可打开；逐页对照公共维修 API 的 150 个门店报价，150/150 金额一致；150 个预约 URL 都携带对应 `mode=in_store`、service ID 和 store ID。结果 `artifacts/seo/r03-preview-acceptance.json`；截图 `artifacts/seo/r03-preview-list.png`、`r03-preview-detail.png`。预览 noindex，发布开关关闭。门店核价签字、内容事实抽检仍需人工确认，未替门店核价。 |
+| R03 | 原清单 50 个预览页线上可打开；本机 150 条报价与预约字段逐条通过；不发布 | 本机 `/repairs/preview` 显示的 50 个 ID 与 R03 清单完全一致，50 个详情页 HTTP 可打开；逐页对照公共维修 API 的 150 个门店报价，150/150 金额一致；150 个预约 URL 都携带对应 `mode=in_store`、service ID 和 store ID。部署后生产预览再次确认 50 页、noindex 和 release closed；生产抽查 service `18343` 详情 HTTP 200，3 店金额和公共 API 一致，3 个预约链接 ID 正确。结果 `artifacts/seo/r03-preview-acceptance.json`；截图 `artifacts/seo/r03-preview-list.png`、`r03-preview-detail.png`、`r03-production-detail.png`。门店核价签字、内容事实抽检仍需人工确认，未替门店核价。 |
 
 ## A01、C01、A02、C02、M01
 

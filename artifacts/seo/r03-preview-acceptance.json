@@ -14,8 +14,19 @@
   "releaseEnabled": false,
   "screenshots": [
     "artifacts/seo/r03-preview-list.png",
-    "artifacts/seo/r03-preview-detail.png"
+    "artifacts/seo/r03-preview-detail.png",
+    "artifacts/seo/r03-production-detail.png"
   ],
+  "production": {
+    "origin": "https://ierepair-dfd7b2qpra-ew.a.run.app",
+    "previewPagesVisible": 50,
+    "previewRobots": "noindex, nofollow",
+    "releaseClosed": true,
+    "sampleServiceId": 18343,
+    "sampleDetailHttp": 200,
+    "sampleOffersMatchPublicApi": true,
+    "sampleBookingLinks": 3
+  },
   "sample": {
     "serviceId": 18343,
     "path": "/repairs/models/nintendo/nintendo-switch-2597/lcd-replacement-18343",
