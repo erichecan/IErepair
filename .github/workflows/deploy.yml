@@ -70,9 +70,9 @@ jobs:
           if [ "$ENABLED" = "true" ]; then
             SITE=$(printf '%s' "$SERVICE" | node -e 'let input="";process.stdin.on("data",x=>input+=x).on("end",()=>{const env=JSON.parse(input).spec?.template?.spec?.containers?.[0]?.env||[];console.log(env.find(x=>x.name==="SITE_URL")?.value||"")})')
             if [ -z "$SITE" ]; then echo "SEO_INDEXING_ENABLED is true but SITE_URL is unset"; exit 1; fi
-            SEO_CHECK_ORIGIN="$URL" SEO_CHECK_CANONICAL_ORIGIN="$SITE" npm run seo:check
+            SEO_CHECK_ORIGIN="$URL" SEO_CHECK_CANONICAL_ORIGIN="$SITE" SEO_CHECK_MODE=public node scripts/seo/check-live-crawlers.mjs
           else
-            SEO_CHECK_ORIGIN="$URL" npm run seo:check -- --blocked
+            SEO_CHECK_ORIGIN="$URL" SEO_CHECK_MODE=blocked node scripts/seo/check-live-crawlers.mjs
           fi
 
       - name: Verify deployment
