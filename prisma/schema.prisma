@@ -38,6 +38,7 @@ model DeviceModel {
   name           String
   brandId        Int
   brand          DeviceBrand     @relation(fields: [brandId], references: [id], onDelete: Cascade)
+  imageUrl       String?          @db.Text
   year           Int?
   isActive       Boolean         @default(true)
   repairServices RepairService[]
@@ -350,4 +351,133 @@ model StockTransfer {
  units Int
  adminId Int
  createdAt DateTime @default(now())
+}
+
+enum SeoKind {
+  repair
+  product
+  store
+  model
+  content
+}
+
+enum SeoState {
+  draft
+  checked
+  sampled
+  live
+  held
+  noindex
+  retired
+}
+
+model SeoPage {
+  id                  Int            @id @default(autoincrement())
+  kind                SeoKind
+  sourceId            String
+  path                String         @unique
+  state               SeoState       @default(draft)
+  liveRevisionId      Int?
+  candidateRevisionId Int?
+  publishedAt         DateTime?
+  updatedAt           DateTime       @updatedAt
+  revisions           SeoRevision[]
+  aliases             SeoAlias[]
+  batchItems          SeoBatchItem[]
+
+  @@unique([kind, sourceId])
+  @@index([state, kind])
+}
+
+model SeoRevision {
+  id              Int      @id @default(autoincrement())
+  pageId          Int
+  page            SeoPage  @relation(fields: [pageId], references: [id])
+  version         Int
+  factsHash       String
+  templateVersion String
+  promptVersion   String
+  blocksJson      Json
+  faqJson         Json
+  metricsJson     Json
+  checksJson      Json
+  reviewer        String?
+  reviewedAt      DateTime?
+  createdAt       DateTime @default(now())
+
+  @@unique([pageId, version])
+}
+
+model SeoAlias {
+  oldPath          String    @id
+  pageId           Int
+  page             SeoPage   @relation(fields: [pageId], references: [id])
+  legacyMerchantId Int?
+  enabledAt        DateTime?
+
+  @@index([pageId])
+}
+
+model CatalogFact {
+  entityType String
+  entityId   String
+  key        String
+  scope      String   @default("global")
+  valueJson  Json
+  unit       String?
+  sourceRef  String
+  verifiedAt DateTime
+  verifiedBy String
+  expiresAt  DateTime?
+
+  @@id([entityType, entityId, key, scope])
+}
+
+model ProductCompatibility {
+  productId     Int
+  deviceModelId Int
+  sourceRef     String
+  verifiedAt    DateTime
+
+  @@id([productId, deviceModelId])
+  @@index([deviceModelId])
+}
+
+model SeoBatch {
+  id           Int            @id @default(autoincrement())
+  kind         SeoKind
+  state        SeoState       @default(draft)
+  sampleSeed   String
+  approvedBy   String?
+  publishedAt  DateTime?
+  createdAt    DateTime       @default(now())
+  items        SeoBatchItem[]
+}
+
+model SeoBatchItem {
+  batchId            Int
+  batch              SeoBatch @relation(fields: [batchId], references: [id])
+  pageId             Int
+  page               SeoPage  @relation(fields: [pageId], references: [id])
+  previousRevisionId Int?
+  targetRevisionId   Int
+  previousState      SeoState
+  targetPath         String
+  checksJson         Json
+
+  @@id([batchId, pageId])
+  @@index([pageId])
+}
+
+model SeoOutbox {
+  eventKey      String   @id
+  path          String
+  action        String
+  sourceVersion String
+  attempts      Int      @default(0)
+  nextAttemptAt DateTime @default(now())
+  sentAt        DateTime?
+  lastError     String?
+
+  @@index([sentAt, nextAttemptAt])
 }

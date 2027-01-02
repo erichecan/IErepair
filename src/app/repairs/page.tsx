@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShopNav from "@/components/shop-nav";
 import ShopFooter from "@/components/shop-footer";
 import { prisma } from "@/lib/prisma";
+import { repairPath } from "@/lib/seo/registry";
 
 export const dynamic = "force-dynamic";
 
@@ -53,6 +54,11 @@ export default async function Repairs() {
     );
     return shop ? { ...location, shop } : null;
   }).filter((location) => location !== null);
+  const repairModels = await prisma.deviceModel.findMany({
+    where: { isActive: true, repairServices: { some: { isActive: true, merchantServices: { some: { isActive: true, price: { gt: 0 }, merchant: { isActive: true } } } } } },
+    select: { id: true, name: true, brand: { select: { name: true, slug: true } } },
+    orderBy: [{ brand: { sortOrder: "asc" } }, { year: "desc" }, { name: "asc" }],
+  });
 
   return (
     <>
@@ -110,6 +116,22 @@ export default async function Repairs() {
                 <Link className="repairs-pill-link" href={`/repair/booking?device=${device.device}`}>Book a Repair</Link>
               </article>
             ))}
+          </div>
+        </section>
+
+        <section className="repairs-devices">
+          <header className="repairs-section-heading">
+            <div><span className="repair-eyebrow">LIVE SERVICE DIRECTORY</span><h2>Repair prices by model<span>.</span></h2></div>
+            <Link href="/repair/booking">Book a repair <b>→</b></Link>
+          </header>
+          <div className="repairs-device-grid">
+            {repairModels.map((model) => {
+              const path = repairPath(model.brand.slug, model.name, "repairs", model.id, 1).split("/").slice(0, -1).join("/");
+              return <article key={model.id}>
+                <h3>{model.brand.name} {model.name}</h3>
+                <Link className="repairs-pill-link" href={path}>See listed repairs and prices</Link>
+              </article>;
+            })}
           </div>
         </section>
 

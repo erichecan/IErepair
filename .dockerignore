@@ -11,3 +11,9 @@ ierepair/.next
 playwright-report
 test-results
 scripts/scraped
+
+.next
+.npm_cache
+ierepair
+src/generated
+.env*

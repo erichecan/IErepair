@@ -1,0 +1,72 @@
+name: SEO checks
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: postgresql://fixture:fixture@localhost:5432/fixture
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: fixture
+          POSTGRES_PASSWORD: fixture
+          POSTGRES_DB: fixture
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U fixture -d fixture"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Apply isolated fixture migrations
+        run: npx prisma migrate deploy
+      - run: npm run build
+      - name: Prepare standalone server assets
+        run: |
+          mkdir -p .next/standalone/.next/static
+          cp -R .next/static/. .next/standalone/.next/static/
+          if [ -d public ]; then cp -R public .next/standalone/public; fi
+      - name: Check preview crawler controls
+        run: |
+          PORT=3487 SEO_INDEXING_ENABLED=false node .next/standalone/server.js > /tmp/ierepair-seo.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 30); do
+            if curl --silent --fail http://localhost:3487/robots.txt > /dev/null; then
+              SEO_CHECK_ORIGIN=http://localhost:3487 npx --no-install tsx scripts/seo/check.ts --blocked
+              exit $?
+            fi
+            sleep 1
+          done
+          cat /tmp/ierepair-seo.log
+          exit 1
+      - name: Check public sitemap and AI discovery files
+        env:
+          SEO_INDEXING_ENABLED: "true"
+          SITE_URL: http://localhost:3488
+          SEO_CHECK_ORIGIN: http://localhost:3488
+        run: |
+          PORT=3488 SEO_INDEXING_ENABLED=true node .next/standalone/server.js > /tmp/ierepair-seo-public.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 30); do
+            if curl --silent --fail http://localhost:3488/robots.txt > /dev/null; then
+              npm run seo:check
+              exit $?
+            fi
+            sleep 1
+          done
+          cat /tmp/ierepair-seo-public.log
+          exit 1

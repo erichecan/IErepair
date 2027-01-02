@@ -1,28 +1,8 @@
 import { prisma } from "./prisma";
+import { listRepairOffers } from "./catalog/queries";
 
 export async function publishedRepairs() {
-  const rows = await prisma.merchantService.findMany({
-    where: {
-      isActive: true,
-      price: { gt: 0 },
-      merchant: { isActive: true, address: { not: null } },
-      repairService: { isActive: true },
-    },
-    select: {
-      id: true,
-      price: true,
-      updatedAt: true,
-      merchant: { select: { id: true, name: true, address: true } },
-      repairService: {
-        select: {
-          id: true,
-          durationMinutes: true,
-          deviceModel: { select: { name: true } },
-          repairType: { select: { nameEn: true } },
-        },
-      },
-    },
-  });
+  const rows = await listRepairOffers();
   return rows.map((row) => {
     const title = [
       row.repairService.deviceModel.name,
@@ -36,6 +16,6 @@ export async function publishedRepairs() {
         .replace(/-$/, "") +
       "-" +
       row.id;
-    return { ...row, title, slug };
+    return { ...row, price: Number(row.price), title, slug };
   });
 }

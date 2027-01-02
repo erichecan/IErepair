@@ -1,5 +1,6 @@
 import { settings } from "./retail-settings";
 import { prisma } from "./prisma";
+import { findProductBySku } from "./catalog/queries";
 
 export async function shopItems() {
   const rows = await prisma.product.findMany({
@@ -46,6 +47,7 @@ export async function shopItems() {
   }));
 }
 export type ShopItem = Awaited<ReturnType<typeof shopItems>>[number];
+export { findProductBySku };
 /** Repeat real catalogue entries for visual merchandising when the live feed is small. */
 export function fillShopItems(items: ShopItem[], count: number): ShopItem[] {
   if (!items.length || count <= items.length) return items.slice(0, count);

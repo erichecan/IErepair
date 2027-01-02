@@ -48,6 +48,35 @@ jobs:
             --cpu=1 \
             --quiet
 
+      - name: Verify public catalog and MCP endpoints
+        run: |
+          URL=$(gcloud run services describe ${{ env.SERVICE_NAME }} \
+            --region=${{ env.REGION }} \
+            --project=${{ env.PROJECT_ID }} \
+            --format="value(status.url)")
+          SEO_SMOKE_ORIGIN="$URL" npm run seo:a01:smoke
+
+      - name: Verify crawler mode
+        run: |
+          URL=$(gcloud run services describe ${{ env.SERVICE_NAME }} \
+            --region=${{ env.REGION }} \
+            --project=${{ env.PROJECT_ID }} \
+            --format="value(status.url)")
+          ENABLED=$(gcloud run services describe ${{ env.SERVICE_NAME }} \
+            --region=${{ env.REGION }} \
+            --project=${{ env.PROJECT_ID }} \
+            --format="value(spec.template.spec.containers[0].env.filter(name=SEO_INDEXING_ENABLED).value)")
+          if [ "$ENABLED" = "true" ]; then
+            SITE=$(gcloud run services describe ${{ env.SERVICE_NAME }} \
+              --region=${{ env.REGION }} \
+              --project=${{ env.PROJECT_ID }} \
+              --format="value(spec.template.spec.containers[0].env.filter(name=SITE_URL).value)")
+            if [ -z "$SITE" ]; then echo "SEO_INDEXING_ENABLED is true but SITE_URL is unset"; exit 1; fi
+            SEO_CHECK_ORIGIN="$URL" SEO_CHECK_CANONICAL_ORIGIN="$SITE" npm run seo:check
+          else
+            SEO_CHECK_ORIGIN="$URL" npm run seo:check -- --blocked
+          fi
+
       - name: Verify deployment
         run: |
           URL=$(gcloud run services describe ${{ env.SERVICE_NAME }} \

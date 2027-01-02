@@ -1,3 +1,4 @@
+import { jsonLd, productSchema } from "@/lib/seo/schema";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cache } from "react";
@@ -7,11 +8,10 @@ import Promises from "@/components/shop-promises";
 import Cards from "@/components/shop-cards";
 import { Gallery, BuyBar } from "@/components/shop-interactions";
 import Add from "@/components/basket-add";
-import { fillShopItems, shopItems, money } from "@/lib/shop";
+import { fillShopItems, shopItems, money, findProductBySku } from "@/lib/shop";
 export const dynamic = "force-dynamic";
 const find = cache(
-  async (sku: string) =>
-    (await shopItems()).find((p) => p.sku === sku) ?? notFound(),
+  async (sku: string) => (await findProductBySku(sku)) ?? notFound(),
 );
 type Props = { params: Promise<{ sku: string }> };
 export async function generateMetadata({ params }: Props) {
@@ -89,7 +89,7 @@ export default async function Product({ params }: Props) {
               <summary>Collection availability by shop</summary>
               {offers.length ? offers.map((o) => (
                 <p key={o.id}>
-                  <b>{o.shop}</b> · {money(o.cents)} · {o.available} in stock
+                  <b>{o.shop}</b> · {money(o.cents)} · Collection subject to shop confirmation
                 </p>
               )) : <p>No shop currently reports stock for this item.</p>}
               <small>Place a collection request and wait for the shop’s ready confirmation before travelling.</small>
@@ -116,25 +116,7 @@ export default async function Product({ params }: Props) {
             <Add sku={p.sku} />
           </BuyBar>
         )}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Product",
-              name: p.name,
-              sku: p.sku,
-              image: p.image,
-              offers: offers.map((o) => ({
-                "@type": "Offer",
-                price: o.cents / 100,
-                priceCurrency: "EUR",
-                availability: "https://schema.org/InStock",
-                seller: { "@type": "Organization", name: o.shop },
-              })),
-            }).replace(/</g, "\\u003c"),
-          }}
-        />
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(productSchema(p, offers))} />
       </main>
       <ShopFooter />
     </>

@@ -6,7 +6,21 @@
     "dev": "next dev",
     "build": "prisma generate && next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "seo:check": "tsx scripts/seo/check.ts",
+    "seo:inventory": "tsx scripts/seo/p00-inventory.ts",
+    "seo:registry:backfill": "tsx scripts/seo/registry-backfill.ts",
+    "seo:baseline": "tsx scripts/seo/baseline.ts",
+    "seo:workflow": "tsx scripts/seo/workflow.ts",
+    "seo:r03": "tsx scripts/seo/r03-first-batch.ts",
+    "seo:c01": "tsx scripts/seo/c01-qualification.ts",
+    "seo:c02": "tsx scripts/seo/c02-mobigo-draft.ts",
+    "seo:a02:questions": "tsx scripts/seo/ai-observation-set.ts",
+    "seo:a02:indexnow": "tsx scripts/seo/indexnow-worker.ts",
+    "seo:a01:smoke": "node scripts/seo/public-api-smoke.mjs",
+    "seo:m01": "tsx scripts/seo/monthly-report.ts",
+    "seo:upload-r2": "tsx scripts/seo/upload-r2.ts",
+    "seo:r01:browser": "tsx scripts/seo/r01-browser-check.ts"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1056.0",
