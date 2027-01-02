@@ -58,13 +58,19 @@ function MenuImageLink({
   asset: MenuImageAsset;
   className?: string;
 }) {
-  const captured = asset.imageMethod === "screenshot_crop";
+  if (!asset.imageUrl) {
+    return <Link className={`mega-menu-text-link ${className}`} href={menuHref(asset)}>{asset.name}</Link>;
+  }
   return (
-    <Link className={`mega-menu-image-link${captured ? " mega-captured-link" : ""} ${className}`} href={menuHref(asset)} aria-label={asset.name}>
+    <Link className={`mega-menu-image-link ${className}`} href={menuHref(asset)} aria-label={asset.name}>
       <img src={asset.imageUrl} alt="" loading="eager" />
-      {!captured && <span>{asset.name}</span>}
+      <span>{asset.name}</span>
     </Link>
   );
+}
+
+function menuItemKey(asset: MenuImageAsset) {
+  return `${asset.menu}:${asset.submenu}:${asset.name}:${asset.href}`;
 }
 
 function menuSections(rows: MenuImageAsset[]): MenuSection[] {
@@ -88,8 +94,8 @@ function CategoryMenu({
 }) {
   const rows = assetsFor("Accessories");
   const featured = rows.filter((row) => row.submenu === "MOST WANTED");
-  const promo = featured[0];
-  const featuredTiles = featured.slice(1);
+  const promo = featured.find((row) => !row.imageUrl);
+  const featuredTiles = featured.filter((row) => Boolean(row.imageUrl));
   const groups = menuSections(rows.filter((row) => row.submenu && row.submenu !== "MOST WANTED"));
   const footer = rows.find((row) => row.name.startsWith("View all"));
   const storeCopy = storeNames.length
@@ -102,18 +108,20 @@ function CategoryMenu({
         <p>Most wanted</p>
         {promo && (
           <Link className="mega-promo-card" href={menuHref(promo)}>
-            <img src={promo.imageUrl} alt="" loading="eager" />
+            <b>{promo.name}</b>
+            <span>Pick your brand and model, see only the cases that fit.</span>
+            <em>Find my case ›</em>
           </Link>
         )}
         <div className="mega-featured-grid">
-          {featuredTiles.map((asset) => <MenuImageLink asset={asset} className="mega-feature-card" key={asset.imageFile} />)}
+          {featuredTiles.map((asset) => <MenuImageLink asset={asset} className="mega-feature-card" key={menuItemKey(asset)} />)}
         </div>
       </div>
       <div className="mega-category-columns">
         {groups.map((group) => (
           <section className="mega-category-group" key={group.title}>
             {group.links.map((asset, index) => (
-              <MenuImageLink asset={asset} className={index === 0 ? "mega-category-title" : asset.name.startsWith("Shop all") ? "mega-view-all" : ""} key={asset.imageFile} />
+              <MenuImageLink asset={asset} className={index === 0 ? "mega-category-title" : asset.name.startsWith("Shop all") ? "mega-view-all" : ""} key={menuItemKey(asset)} />
             ))}
           </section>
         ))}
@@ -151,19 +159,19 @@ function ProductFamilyMenu({
           <>
             <aside className="mega-featured">
               <p>Most wanted</p>
-              <div className="mega-featured-grid">{featured.map((asset) => <MenuImageLink asset={asset} className="mega-feature-card mega-family-feature-card" key={asset.imageFile} />)}</div>
+              <div className="mega-featured-grid">{featured.map((asset) => <MenuImageLink asset={asset} className="mega-feature-card mega-family-feature-card" key={menuItemKey(asset)} />)}</div>
             </aside>
             <div className="mega-category-columns">
               {groups.map((group) => (
                 <section className="mega-category-group" key={group.title}>
-                  {group.links.map((asset, index) => <MenuImageLink asset={asset} className={index === 0 ? "mega-category-title" : ""} key={asset.imageFile} />)}
+                  {group.links.map((asset, index) => <MenuImageLink asset={asset} className={index === 0 ? "mega-category-title" : ""} key={menuItemKey(asset)} />)}
                 </section>
               ))}
             </div>
           </>
         ) : (
           <div className={`family-feature-grid family-feature-grid-${label.toLowerCase()}`}>
-            {featured.map((asset) => <MenuImageLink asset={asset} className="mega-feature-card mega-family-feature-card" key={asset.imageFile} />)}
+            {featured.map((asset) => <MenuImageLink asset={asset} className="mega-feature-card mega-family-feature-card" key={menuItemKey(asset)} />)}
           </div>
         )}
         <div className="mega-footer">
@@ -183,20 +191,10 @@ function AccountIcon() {
   return <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4" /><path d="M5.5 20c.5-3.5 2.7-5.4 6.5-5.4s6 1.9 6.5 5.4" /></svg>;
 }
 
-function MenuTrigger({ label, href, hasMenu = false, imageAsset }: { label: string; href: string; hasMenu?: boolean; imageAsset?: MenuImageAsset }) {
+function MenuTrigger({ label, href }: { label: string; href: string }) {
   return (
-    <div className={`retail-menu-entry${hasMenu ? " has-mega" : ""}`}>
+    <div className="retail-menu-entry">
       <Link className="retail-menu-link" href={href}>{label}</Link>
-      {hasMenu && (
-        <details className="retail-menu-disclosure">
-          <summary aria-label={`Show ${label} links`}><span aria-hidden="true">⌄</span></summary>
-        </details>
-      )}
-      {hasMenu && imageAsset && (
-        <div className="mega-panel repair-mega" role="group" aria-label="Repair menu">
-          <MenuImageLink asset={imageAsset} className="repair-mega-image" />
-        </div>
-      )}
     </div>
   );
 }
@@ -232,7 +230,7 @@ export default async function ShopNav() {
               </details>
               <CategoryMenu storeNames={storeNames} />
             </div>
-            <MenuTrigger label="Repair" href="/repairs" hasMenu imageAsset={assetsFor("Repair")[0]} />
+            <MenuTrigger label="Repair" href="/repairs" />
             <MenuTrigger label="Stores" href="/stores" />
           </nav>
 
@@ -251,11 +249,11 @@ export default async function ShopNav() {
                 <details key={menu.label}>
                   <summary>{menu.label}</summary>
                   <div>
-                    {assetsFor(menu.label).map((asset) => <MenuImageLink asset={asset} key={asset.imageFile} />)}
+                    {assetsFor(menu.label).map((asset) => <MenuImageLink asset={asset} key={menuItemKey(asset)} />)}
                   </div>
                 </details>
               ))}
-              <details><summary>Accessories</summary><div>{assetsFor("Accessories").map((asset) => <MenuImageLink asset={asset} key={asset.imageFile} />)}</div></details>
+              <details><summary>Accessories</summary><div>{assetsFor("Accessories").map((asset) => <MenuImageLink asset={asset} key={menuItemKey(asset)} />)}</div></details>
               <MenuImageLink asset={assetsFor("Repair")[0]} />
               <Link href="/stores">Stores</Link>
               <Link href="/order?track=1">Track an order</Link>

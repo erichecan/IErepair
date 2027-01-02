@@ -40,324 +40,324 @@
     "submenu": "iPhone",
     "name": "iPhone",
     "href": "https://fone4u.ie/categories/shop-all-iphone/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/005_phones_iphone.png",
-    "imageFile": "images/005_phones_iphone.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "iPhone",
     "name": "iPhone 18 Series",
     "href": "https://fone4u.ie/categories/iphone-18-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/006_phones_iphone-18-series.png",
-    "imageFile": "images/006_phones_iphone-18-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "iPhone",
     "name": "iPhone 17 Series",
     "href": "https://fone4u.ie/categories/iphone-17-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/007_phones_iphone-17-series.png",
-    "imageFile": "images/007_phones_iphone-17-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "iPhone",
     "name": "iPhone 16 Series",
     "href": "https://fone4u.ie/categories/iphone-16-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/008_phones_iphone-16-series.png",
-    "imageFile": "images/008_phones_iphone-16-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "iPhone",
     "name": "iPhone 15 Series",
     "href": "https://fone4u.ie/categories/iphone-15-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/009_phones_iphone-15-series.png",
-    "imageFile": "images/009_phones_iphone-15-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "iPhone",
     "name": "iPhone 14 Series",
     "href": "https://fone4u.ie/categories/iphone-14-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/010_phones_iphone-14-series.png",
-    "imageFile": "images/010_phones_iphone-14-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "iPhone",
     "name": "iPhone 13 Series",
     "href": "https://fone4u.ie/categories/iphone-13-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/011_phones_iphone-13-series.png",
-    "imageFile": "images/011_phones_iphone-13-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "iPhone",
     "name": "iPhone 12 Series",
     "href": "https://fone4u.ie/categories/iphone-12-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/012_phones_iphone-12-series.png",
-    "imageFile": "images/012_phones_iphone-12-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "iPhone",
     "name": "iPhone 11 Series",
     "href": "https://fone4u.ie/categories/iphone-11-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/013_phones_iphone-11-series.png",
-    "imageFile": "images/013_phones_iphone-11-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "iPhone",
     "name": "iPhone SE Series",
     "href": "https://fone4u.ie/categories/iphone-se-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/014_phones_iphone-se-series.png",
-    "imageFile": "images/014_phones_iphone-se-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "iPhone",
     "name": "Shop all ›",
     "href": "https://fone4u.ie/categories/shop-all-iphone/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/015_phones_shop-all.png",
-    "imageFile": "images/015_phones_shop-all.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "Samsung",
     "name": "Samsung",
     "href": "https://fone4u.ie/categories/shop-all-samsung/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/016_phones_samsung.png",
-    "imageFile": "images/016_phones_samsung.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "Samsung",
     "name": "Samsung S26 Series",
     "href": "https://fone4u.ie/categories/samsung-galaxy-s26-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/017_phones_samsung-s26-series.png",
-    "imageFile": "images/017_phones_samsung-s26-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "Samsung",
     "name": "Samsung S25 Series",
     "href": "https://fone4u.ie/categories/samsung-galaxy-s25-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/018_phones_samsung-s25-series.png",
-    "imageFile": "images/018_phones_samsung-s25-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "Samsung",
     "name": "Samsung S24 Series",
     "href": "https://fone4u.ie/categories/samsung-galaxy-s24-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/019_phones_samsung-s24-series.png",
-    "imageFile": "images/019_phones_samsung-s24-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "Samsung",
     "name": "Samsung S23 Series",
     "href": "https://fone4u.ie/categories/samsung-galaxy-s23-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/020_phones_samsung-s23-series.png",
-    "imageFile": "images/020_phones_samsung-s23-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "Samsung",
     "name": "Samsung S22 Series",
     "href": "https://fone4u.ie/categories/samsung-galaxy-s22-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/021_phones_samsung-s22-series.png",
-    "imageFile": "images/021_phones_samsung-s22-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "Samsung",
     "name": "Samsung S21 Series",
     "href": "https://fone4u.ie/categories/samsung-galaxy-s21-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/022_phones_samsung-s21-series.png",
-    "imageFile": "images/022_phones_samsung-s21-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "Samsung",
     "name": "Samsung S20 Series",
     "href": "https://fone4u.ie/categories/samsung-galaxy-s20-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/023_phones_samsung-s20-series.png",
-    "imageFile": "images/023_phones_samsung-s20-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "Samsung",
     "name": "Samsung A Series",
     "href": "https://fone4u.ie/categories/samsung-galaxy-a-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/024_phones_samsung-a-series.png",
-    "imageFile": "images/024_phones_samsung-a-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "Samsung",
     "name": "Samsung Z Series",
     "href": "https://fone4u.ie/categories/samsung-galaxy-z-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/025_phones_samsung-z-series.png",
-    "imageFile": "images/025_phones_samsung-z-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "Samsung",
     "name": "Shop all ›",
     "href": "https://fone4u.ie/categories/shop-all-samsung/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/026_phones_shop-all.png",
-    "imageFile": "images/026_phones_shop-all.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "More brands",
     "name": "More brands",
     "href": "https://fone4u.ie/categories/phones/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/027_phones_more-brands.png",
-    "imageFile": "images/027_phones_more-brands.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "More brands",
     "name": "Oppo",
     "href": "https://fone4u.ie/categories/oppo/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/028_phones_oppo.png",
-    "imageFile": "images/028_phones_oppo.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "More brands",
     "name": "Nokia",
     "href": "https://fone4u.ie/categories/nokia/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/029_phones_nokia.png",
-    "imageFile": "images/029_phones_nokia.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "More brands",
     "name": "Nothing Smartphone",
     "href": "https://fone4u.ie/categories/nothing-smartphones/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/030_phones_nothing-smartphone.png",
-    "imageFile": "images/030_phones_nothing-smartphone.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "More brands",
     "name": "Doro",
     "href": "https://fone4u.ie/categories/doro/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/031_phones_doro.png",
-    "imageFile": "images/031_phones_doro.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "More brands",
     "name": "Xiaomi Series",
     "href": "https://fone4u.ie/categories/xiaomi/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/032_phones_xiaomi-series.png",
-    "imageFile": "images/032_phones_xiaomi-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "More brands",
     "name": "Google Pixel Series",
     "href": "https://fone4u.ie/categories/google-pixel/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/033_phones_google-pixel-series.png",
-    "imageFile": "images/033_phones_google-pixel-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "More brands",
     "name": "Microphone",
     "href": "https://fone4u.ie/categories/microphone/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/034_phones_microphone.png",
-    "imageFile": "images/034_phones_microphone.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "More brands",
     "name": "Gaming Console",
     "href": "https://fone4u.ie/categories/gaming-console/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/035_phones_gaming-console.png",
-    "imageFile": "images/035_phones_gaming-console.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "More brands",
     "name": "Projector",
     "href": "https://fone4u.ie/categories/projector/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/036_phones_projector.png",
-    "imageFile": "images/036_phones_projector.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "More brands",
     "name": "kids",
     "href": "https://fone4u.ie/categories/kids/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/037_phones_kids.png",
-    "imageFile": "images/037_phones_kids.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "More brands",
     "name": "Samsung XCover Series",
     "href": "https://fone4u.ie/categories/samsung-xcover-series/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/038_phones_samsung-xcover-series.png",
-    "imageFile": "images/038_phones_samsung-xcover-series.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "More brands",
     "name": "Shop all ›",
     "href": "https://fone4u.ie/categories/phones/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/039_phones_shop-all.png",
-    "imageFile": "images/039_phones_shop-all.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Phones",
     "submenu": "",
     "name": "View all 128 phones →",
     "href": "https://fone4u.ie/categories/phones/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/040_phones_view-all-128-phones.png",
-    "imageFile": "images/040_phones_view-all-128-phones.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Tablets",
@@ -391,9 +391,9 @@
     "submenu": "",
     "name": "View all 30 tablets →",
     "href": "https://fone4u.ie/categories/tablets/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/044_tablets_view-all-30-tablets.png",
-    "imageFile": "images/044_tablets_view-all-30-tablets.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Laptops",
@@ -418,18 +418,18 @@
     "submenu": "",
     "name": "View all 8 laptops →",
     "href": "https://fone4u.ie/categories/laptops/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/047_laptops_view-all-8-laptops.png",
-    "imageFile": "images/047_laptops_view-all-8-laptops.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "MOST WANTED",
     "name": "Phone cases",
     "href": "https://fone4u.ie/categories/phone-cases/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/048_accessories_phone-cases.png",
-    "imageFile": "images/048_accessories_phone-cases.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
@@ -472,341 +472,341 @@
     "submenu": "Audio",
     "name": "Audio",
     "href": "https://fone4u.ie/categories/audio/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/053_accessories_audio.png",
-    "imageFile": "images/053_accessories_audio.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Audio",
     "name": "Earbuds",
     "href": "https://fone4u.ie/categories/earbuds/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/054_accessories_earbuds.png",
-    "imageFile": "images/054_accessories_earbuds.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Audio",
     "name": "Headphones",
     "href": "https://fone4u.ie/categories/headphones/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/055_accessories_headphones.png",
-    "imageFile": "images/055_accessories_headphones.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Audio",
     "name": "Wired Earphones",
     "href": "https://fone4u.ie/categories/wired-earphones/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/056_accessories_wired-earphones.png",
-    "imageFile": "images/056_accessories_wired-earphones.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Audio",
     "name": "Bluetooth Speakers",
     "href": "https://fone4u.ie/categories/bluetooth-speakers/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/057_accessories_bluetooth-speakers.png",
-    "imageFile": "images/057_accessories_bluetooth-speakers.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Audio",
     "name": "Shop all ›",
     "href": "https://fone4u.ie/categories/audio/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/058_accessories_shop-all.png",
-    "imageFile": "images/058_accessories_shop-all.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Wearables",
     "name": "Wearables",
     "href": "https://fone4u.ie/categories/wearables/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/059_accessories_wearables.png",
-    "imageFile": "images/059_accessories_wearables.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Wearables",
     "name": "Activity Trackers",
     "href": "https://fone4u.ie/categories/activity-trackers/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/060_accessories_activity-trackers.png",
-    "imageFile": "images/060_accessories_activity-trackers.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Wearables",
     "name": "Smart Watches",
     "href": "https://fone4u.ie/categories/smart-watches/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/061_accessories_smart-watches.png",
-    "imageFile": "images/061_accessories_smart-watches.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Wearables",
     "name": "Shop all ›",
     "href": "https://fone4u.ie/categories/wearables/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/062_accessories_shop-all.png",
-    "imageFile": "images/062_accessories_shop-all.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Charging & Connectivity",
     "name": "Charging & Connectivity",
     "href": "https://fone4u.ie/categories/charging-and-connectivity/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/063_accessories_charging-connectivity.png",
-    "imageFile": "images/063_accessories_charging-connectivity.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Charging & Connectivity",
     "name": "Chargers",
     "href": "https://fone4u.ie/categories/chargers/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/064_accessories_chargers.png",
-    "imageFile": "images/064_accessories_chargers.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Charging & Connectivity",
     "name": "Powerbanks",
     "href": "https://fone4u.ie/categories/powerbanks/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/065_accessories_powerbanks.png",
-    "imageFile": "images/065_accessories_powerbanks.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Charging & Connectivity",
     "name": "Charging Cables",
     "href": "https://fone4u.ie/categories/charging-cables/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/066_accessories_charging-cables.png",
-    "imageFile": "images/066_accessories_charging-cables.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Charging & Connectivity",
     "name": "Smart Watch Chargers",
     "href": "https://fone4u.ie/categories/smart-watch-chargers/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/067_accessories_smart-watch-chargers.png",
-    "imageFile": "images/067_accessories_smart-watch-chargers.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Charging & Connectivity",
     "name": "Shop all ›",
     "href": "https://fone4u.ie/categories/charging-and-connectivity/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/068_accessories_shop-all.png",
-    "imageFile": "images/068_accessories_shop-all.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Phone Accessories",
     "name": "Phone Accessories",
     "href": "https://fone4u.ie/categories/phone-accessories/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/069_accessories_phone-accessories.png",
-    "imageFile": "images/069_accessories_phone-accessories.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Phone Accessories",
     "name": "Phone Cases",
     "href": "https://fone4u.ie/categories/phone-cases/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/070_accessories_phone-cases.png",
-    "imageFile": "images/070_accessories_phone-cases.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Phone Accessories",
     "name": "Screen Protectors",
     "href": "https://fone4u.ie/categories/screen-protectors/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/071_accessories_screen-protectors.png",
-    "imageFile": "images/071_accessories_screen-protectors.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Phone Accessories",
     "name": "Shop all ›",
     "href": "https://fone4u.ie/categories/phone-accessories/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/072_accessories_shop-all.png",
-    "imageFile": "images/072_accessories_shop-all.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Others",
     "name": "Others",
     "href": "https://fone4u.ie/categories/other-accessories/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/073_accessories_others.png",
-    "imageFile": "images/073_accessories_others.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Others",
     "name": "Gadgets",
     "href": "https://fone4u.ie/categories/gadgets/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/074_accessories_gadgets.png",
-    "imageFile": "images/074_accessories_gadgets.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Others",
     "name": "Stylus Pens",
     "href": "https://fone4u.ie/categories/stylus-pens/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/075_accessories_stylus-pens.png",
-    "imageFile": "images/075_accessories_stylus-pens.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Others",
     "name": "Shop all ›",
     "href": "https://fone4u.ie/categories/other-accessories/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/076_accessories_shop-all.png",
-    "imageFile": "images/076_accessories_shop-all.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Car Accessories",
     "name": "Car Accessories",
     "href": "https://fone4u.ie/categories/car-accessories/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/077_accessories_car-accessories.png",
-    "imageFile": "images/077_accessories_car-accessories.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Car Accessories",
     "name": "Car Phone Holders",
     "href": "https://fone4u.ie/categories/car-phone-holders/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/078_accessories_car-phone-holders.png",
-    "imageFile": "images/078_accessories_car-phone-holders.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Car Accessories",
     "name": "Car Chargers",
     "href": "https://fone4u.ie/categories/car-chargers/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/079_accessories_car-chargers.png",
-    "imageFile": "images/079_accessories_car-chargers.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Car Accessories",
     "name": "Shop all ›",
     "href": "https://fone4u.ie/categories/car-accessories/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/080_accessories_shop-all.png",
-    "imageFile": "images/080_accessories_shop-all.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Gaming Accessories",
     "name": "Gaming Accessories",
     "href": "https://fone4u.ie/categories/gaming-accessories/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/081_accessories_gaming-accessories.png",
-    "imageFile": "images/081_accessories_gaming-accessories.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Gaming Accessories",
     "name": "Gaming Mouse",
     "href": "https://fone4u.ie/categories/gaming-mouse/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/082_accessories_gaming-mouse.png",
-    "imageFile": "images/082_accessories_gaming-mouse.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Gaming Accessories",
     "name": "Gaming HeadPhones",
     "href": "https://fone4u.ie/categories/gaming-headphones/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/083_accessories_gaming-headphones.png",
-    "imageFile": "images/083_accessories_gaming-headphones.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Gaming Accessories",
     "name": "Controllers",
     "href": "https://fone4u.ie/categories/controllers/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/084_accessories_controllers.png",
-    "imageFile": "images/084_accessories_controllers.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Gaming Accessories",
     "name": "Gaming Keyboards",
     "href": "https://fone4u.ie/categories/gaming-keyboards/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/085_accessories_gaming-keyboards.png",
-    "imageFile": "images/085_accessories_gaming-keyboards.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Gaming Accessories",
     "name": "Shop all ›",
     "href": "https://fone4u.ie/categories/gaming-accessories/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/086_accessories_shop-all.png",
-    "imageFile": "images/086_accessories_shop-all.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Computer Accessories",
     "name": "Computer Accessories",
     "href": "https://fone4u.ie/categories/computer-accessories/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/087_accessories_computer-accessories.png",
-    "imageFile": "images/087_accessories_computer-accessories.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "Computer Accessories",
     "name": "Shop all ›",
     "href": "https://fone4u.ie/categories/computer-accessories/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/088_accessories_shop-all.png",
-    "imageFile": "images/088_accessories_shop-all.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Accessories",
     "submenu": "",
     "name": "View all 166 accessories →",
     "href": "https://fone4u.ie/categories/accessories/products",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/089_accessories_view-all-166-accessories.png",
-    "imageFile": "images/089_accessories_view-all-166-accessories.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   },
   {
     "menu": "Repair",
     "submenu": "",
     "name": "Repair",
     "href": "https://fone4u.ie/repair",
-    "imageUrl": "https://pub-fe598c3d7c234c4f8a7de9f27913da06.r2.dev/menu/090_repair_repair.png",
-    "imageFile": "images/090_repair_repair.png",
-    "imageMethod": "screenshot_crop"
+    "imageUrl": "",
+    "imageFile": "",
+    "imageMethod": "text_link"
   }
 ]
