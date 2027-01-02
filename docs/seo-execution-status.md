@@ -37,4 +37,4 @@
 - R2 上传代码在 `scripts/seo/upload-r2.ts`，权限约定在 `docs/seo-artifact-storage.md`。上传仍因缺 Cloudflare R2 account/key/secret/bucket 配置而阻塞；证据 `artifacts/seo/r2-upload-attempt.log`。未把密钥写入仓库。
 - 当前工作树存在大量既存未提交文件。没有把混杂改动推到 main，也没有部署 Cloud Run。要实际执行 SEO GitHub CI 和生产 discovery 上线，需先把 SEO 变更安全拆分进独立提交/PR；生产 migration 还需迁移基线与备份恢复确认。
 - Public API 使用进程内 60 次/分钟限流，只适合作为应用层基础保护；生产需在 Cloudflare/网关侧配置跨实例限流后再对外大规模开放。未核实的 canonical 域名不由本次接口 fallback 猜测，OpenAPI 和发现文件用相对地址。IndexNow 密钥与 R2 密钥都不在代码库。
-- 14 项总表：P00、P01、P03、R01、R02 的本地范围完成；P00B 的域名/GSC、P02 生产迁移、P03/P04 生产部署、P04 远程 CI、R03 人工核验仍有条件。A01、C01、A02、C02、M01 未开始；M01 从正式发布日开始计 28 天。
+- 14 项总表：P03/P04 基础设施和公开只读 API 已部署，SEO 索引仍关闭；P00B 的正式 canonical/GSC、P02 生产迁移、R03 人工核验仍有条件。A01 已部署 smoke 通过；C01 资格盘点完成但 407 件暂缓；A02 MCP 线上 smoke 通过、IndexNow 未启用；C02 缺供应商全量事实，未写产品草稿；M01 因无观察数据结论 HOLD。M01 的 28 天从批准发布首批页后开始计算。
