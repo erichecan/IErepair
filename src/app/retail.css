@@ -2128,7 +2128,7 @@ body:has(.retail-header) .fonfix-repair-page .repair-flow-progress > div:not(:la
 .retail-main-nav .mega-panel {
   position: absolute;
   z-index: 40;
-  top: 76px;
+  top: 66px;
   left: 50%;
   display: none;
   width: min(1232px, calc(100vw - 40px));
