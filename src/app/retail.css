@@ -2149,6 +2149,46 @@ body:has(.retail-header) .fonfix-repair-page .repair-flow-progress > div:not(:la
 .family-mega {
   grid-template-columns: minmax(245px, .88fr) minmax(0, 2.12fr);
 }
+.family-mega-phones { grid-template-columns: 250px minmax(0, 1fr); }
+.family-mega-simple { grid-template-columns: minmax(0, 1fr); }
+.mega-menu-image-link {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+  color: #3d4b61;
+  text-decoration: none;
+}
+.mega-menu-image-link img {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 26px;
+  border-radius: 4px;
+  background: #f1f4f7;
+  object-fit: contain;
+}
+.mega-menu-image-link span { min-width: 0; }
+.mega-menu-image-link:hover { color: #087fc1; }
+.mega-promo-card {
+  display: block;
+  margin: 0 0 10px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #122c42;
+}
+.mega-promo-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.repair-mega { grid-template-columns: 1fr; width: 260px !important; left: 50% !important; padding: 14px; }
+.repair-mega-image { font-weight: 700; }
+.mega-footer-image-link { color: #087fc1 !important; font-weight: 700 !important; }
+.mega-footer-image-link img { width: 24px; height: 22px; }
+.mega-footer-image-link span { white-space: nowrap; }
+.mega-footer-image-link.mega-captured-link img { width: auto; height: auto; max-width: 220px; max-height: 32px; }
+.repair-mega .mega-captured-link img { width: 100%; height: auto; max-height: none; }
 .mega-featured {
   min-width: 0;
   padding: 20px;
@@ -2190,7 +2230,37 @@ body:has(.retail-header) .fonfix-repair-page .repair-flow-progress > div:not(:la
   background: #f1f4f7;
   object-fit: contain;
 }
-.mega-category-placeholder { color: #077fc0; font-size: 25px; font-weight: 800; }
+.mega-category-placeholder { border: 1px solid #e8edf2; background: linear-gradient(145deg, #f7f9fb, #edf2f6); }
+.mega-family-image-placeholder {
+  display: grid;
+  width: 100%;
+  aspect-ratio: 1.2 / 1;
+  place-items: center;
+  border-radius: 7px;
+  border: 1px solid #e2eaf0;
+  background: linear-gradient(145deg, #f5f8fa, #eaf0f4);
+}
+.family-feature-grid {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  padding: 18px 22px;
+}
+.family-feature-grid-tablets { grid-template-columns: repeat(3, 210px); }
+.family-feature-grid-laptops { grid-template-columns: repeat(2, 210px); }
+.family-feature-grid .mega-family-feature-card {
+  min-height: 176px;
+  justify-items: center;
+  gap: 8px;
+  padding: 12px;
+  text-align: center;
+}
+.family-feature-grid .mega-family-feature-card img {
+  width: 118px;
+  height: 112px;
+  aspect-ratio: auto;
+}
+.family-feature-grid .mega-family-feature-card span { font-size: 14px; font-weight: 750; }
 .mega-family-card {
   display: flex;
   min-height: 190px;
@@ -2217,6 +2287,7 @@ body:has(.retail-header) .fonfix-repair-page .repair-flow-progress > div:not(:la
 .mega-family-card small { color: #708095; font-size: 12px; }
 .mega-family-card a { margin-top: auto; color: #087fc1; font-size: 13px; font-weight: 700; text-decoration: none; }
 .mega-feature-card b { overflow: hidden; font-size: 12px; line-height: 1.25; text-overflow: ellipsis; }
+.mega-feature-card span { overflow: hidden; font-size: 12px; font-weight: 750; line-height: 1.25; text-overflow: ellipsis; }
 .mega-feature-card small { color: #708095; font-size: 11px; letter-spacing: 0; text-transform: none; }
 .mega-category-columns {
   display: grid;
@@ -2237,6 +2308,29 @@ body:has(.retail-header) .fonfix-repair-page .repair-flow-progress > div:not(:la
   line-height: 1.35;
   text-decoration: none;
 }
+.retail-main-nav .mega-category-group .mega-menu-image-link {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 6px;
+}
+.retail-main-nav .mega-category-group .mega-menu-image-link img { width: 26px; height: 24px; }
+.retail-main-nav .mega-category-group .mega-menu-image-link span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.retail-main-nav .mega-category-group .mega-menu-image-link.mega-captured-link {
+  display: block;
+  width: 100%;
+  line-height: 0;
+}
+.retail-main-nav .mega-category-group .mega-captured-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 40px;
+  border-radius: 0;
+  background: transparent;
+  object-fit: contain;
+  object-position: left center;
+}
 .retail-main-nav .mega-category-group .mega-category-title {
   margin-bottom: 2px;
   color: #102440;
@@ -2245,6 +2339,7 @@ body:has(.retail-header) .fonfix-repair-page .repair-flow-progress > div:not(:la
 }
 .retail-main-nav .mega-category-group a:hover { color: #087fc1; }
 .retail-main-nav .mega-category-group .mega-view-all { margin-top: 2px; color: #087fc1; font-weight: 700; }
+.retail-main-nav .mega-category-group .mega-category-title img { width: 20px; height: 20px; }
 .mega-footer {
   display: flex;
   grid-column: 1 / -1;
