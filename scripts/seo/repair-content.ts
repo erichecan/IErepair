@@ -3,13 +3,13 @@ import { prisma } from "../../src/lib/prisma";
 import { repairPath } from "../../src/lib/seo/registry";
 import { scoreRepairDraft, type RepairDraft } from "../../src/lib/seo/quality";
 
-export async function createRepairDrafts(batchId: number, limit: number) {
+export async function createRepairDrafts(batchId: number, limit: number, selectedServiceIds?: number[]) {
   const batch = await prisma.seoBatch.findUniqueOrThrow({ where: { id: batchId } });
   if (batch.kind !== "repair" || batch.state !== "draft") throw new Error("Draft requires a repair batch in draft state");
   const services = await prisma.repairService.findMany({
-    where: { isActive: true, deviceModel: { isActive: true }, merchantServices: { some: { isActive: true, price: { gt: 0 }, merchant: { isActive: true } } } },
+    where: { ...(selectedServiceIds?.length ? { id: { in: selectedServiceIds } } : {}), isActive: true, deviceModel: { isActive: true }, merchantServices: { some: { isActive: true, price: { gt: 0 }, merchant: { isActive: true } } } },
     select: { id: true, updatedAt: true, deviceModel: { select: { id: true, name: true, brand: { select: { name: true, slug: true } } } }, repairType: { select: { nameEn: true } }, merchantServices: { where: { isActive: true, price: { gt: 0 }, merchant: { isActive: true } }, select: { id: true, price: true, updatedAt: true, merchant: { select: { id: true, name: true, address: true } } }, orderBy: { merchantId: "asc" } } },
-    orderBy: { id: "asc" }, take: limit,
+    orderBy: { id: "asc" }, take: selectedServiceIds?.length ?? limit,
   });
 
   for (const service of services) {
@@ -33,7 +33,7 @@ export async function createRepairDrafts(batchId: number, limit: number) {
       ],
     };
     const serviceFacts = [`service:${service.id}`, `model:${service.deviceModel.id}`, ...offers.flatMap((offer) => [`offer:${offer.id}:price`, `store:${offer.id}:name`])];
-    const suppliedValues = [service.deviceModel.name, service.repairType.nameEn, ...offers.flatMap((offer) => [offer.price.toFixed(2), `EUR ${offer.price.toFixed(2)}`])];
+    const suppliedValues = [service.deviceModel.brand.name, service.deviceModel.name, service.repairType.nameEn, ...offers.flatMap((offer) => [offer.address ?? "", offer.price.toFixed(2), `EUR ${offer.price.toFixed(2)}`])];
     const peers = await prisma.seoRevision.findMany({ where: { page: { kind: "repair", id: { not: page.id } } }, select: { blocksJson: true, faqJson: true }, take: 100 });
     const peerText = peers.map((peer) => JSON.stringify([peer.blocksJson, peer.faqJson]));
     const metrics = scoreRepairDraft({ draft, peers: peerText, peerFacts: [], suppliedValues, serviceFacts });

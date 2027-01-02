@@ -1,0 +1,203 @@
+
+> ierepair-tmp@0.1.0 build
+> prisma generate && next build
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+
+✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 137ms
+
+▲ Next.js 16.5.3 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 18ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1745ms
+  Running TypeScript ...
+  Finished TypeScript in 1844ms ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/79) ...
+  Generating static pages using 9 workers (19/79) 
+  Generating static pages using 9 workers (39/79) 
+  Generating static pages using 9 workers (59/79) 
+(node:44891) Warning: SECURITY WARNING: The SSL modes 'prefer', 'require', and 'verify-ca' are treated as aliases for 'verify-full'.
+In the next major version (pg-connection-string v3.0.0 and pg v9.0.0), these modes will adopt standard libpq semantics, which have weaker security guarantees.
+
+To prepare for this change:
+- If you want the current behavior, explicitly use 'sslmode=verify-full'
+- If you want libpq compatibility now, use 'uselibpqcompat=true&sslmode=require'
+
+See https://www.postgresql.org/docs/current/libpq-ssl.html for libpq SSL mode definitions.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Generating static pages using 9 workers (79/79) in 1992ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ƒ /
+├ ○ /_not-found
+├ ƒ /.well-known/api-catalog
+├ ƒ /.well-known/mcp/server-card.json
+├ ƒ /accessories
+├ ƒ /accessories/[sku]
+├ ○ /account/bookings
+├ ○ /admin
+├ ƒ /admin/categories
+├ ƒ /admin/dashboard
+├ ○ /admin/login
+├ ƒ /admin/merchants
+├ ƒ /admin/merchants/[id]
+├ ƒ /admin/products
+├ ƒ /admin/repair-catalog
+├ ƒ /admin/repair-catalog/[categoryId]
+├ ƒ /admin/repair-catalog/[categoryId]/[brandId]
+├ ƒ /admin/repair-catalog/[categoryId]/[brandId]/[modelId]
+├ ƒ /admin/retail
+├ ƒ /admin/seo
+├ ƒ /admin/stock
+├ ƒ /agent-skills/index.json
+├ ƒ /api/admin/auth/login
+├ ƒ /api/admin/auth/logout
+├ ƒ /api/admin/device-brands/[id]
+├ ƒ /api/admin/device-categories
+├ ƒ /api/admin/device-categories/[id]
+├ ƒ /api/admin/device-categories/[id]/brands
+├ ƒ /api/admin/device-categories/[id]/repair-types
+├ ƒ /api/admin/device-models
+├ ƒ /api/admin/device-models/[id]
+├ ƒ /api/admin/finance
+├ ƒ /api/admin/merchants
+├ ƒ /api/admin/merchants/[id]
+├ ƒ /api/admin/product-categories
+├ ƒ /api/admin/product-categories/[id]
+├ ƒ /api/admin/products
+├ ƒ /api/admin/products/[id]
+├ ƒ /api/admin/repair-catalog
+├ ƒ /api/admin/repair-catalog/[categoryId]/[brandId]/[modelId]/services
+├ ƒ /api/admin/repair-catalog/[categoryId]/[brandId]/models
+├ ƒ /api/admin/repair-catalog/[categoryId]/brands
+├ ƒ /api/admin/repair-services
+├ ƒ /api/admin/repair-services/[id]
+├ ƒ /api/admin/repair-types/[id]
+├ ƒ /api/admin/seo/batches
+├ ƒ /api/admin/seo/batches/[id]
+├ ƒ /api/admin/upload/presign
+├ ƒ /api/agent/audit
+├ ƒ /api/agent/audit/[id]/rollback
+├ ƒ /api/agent/catalog/categories
+├ ƒ /api/agent/catalog/categories/[slug]
+├ ƒ /api/agent/catalog/import
+├ ƒ /api/agent/catalog/prices/adjust
+├ ƒ /api/agent/catalog/products
+├ ƒ /api/agent/catalog/products/[sku]
+├ ƒ /api/agent/catalog/products/batch-patch
+├ ƒ /api/agent/content
+├ ƒ /api/agent/content/[key]
+├ ƒ /api/agent/content/batch
+├ ƒ /api/agent/repairs/bookings
+├ ƒ /api/agent/repairs/catalog
+├ ƒ /api/agent/repairs/catalog/import
+├ ƒ /api/agent/repairs/flow-config
+├ ƒ /api/agent/repairs/prices
+├ ƒ /api/agent/stores
+├ ƒ /api/agent/stores/[id]
+├ ƒ /api/catalog
+├ ƒ /api/merchant/auth/change-password
+├ ƒ /api/merchant/auth/login
+├ ƒ /api/merchant/auth/logout
+├ ƒ /api/merchant/bookings
+├ ƒ /api/merchant/bookings/[id]
+├ ƒ /api/merchant/catalog/categories
+├ ƒ /api/merchant/catalog/device-brands
+├ ƒ /api/merchant/catalog/device-categories
+├ ƒ /api/merchant/catalog/device-models
+├ ƒ /api/merchant/catalog/products
+├ ƒ /api/merchant/catalog/services
+├ ƒ /api/merchant/checkin
+├ ƒ /api/merchant/hours
+├ ƒ /api/merchant/images
+├ ƒ /api/merchant/me
+├ ƒ /api/merchant/products
+├ ƒ /api/merchant/products/[id]
+├ ƒ /api/merchant/reviews
+├ ƒ /api/merchant/services
+├ ƒ /api/merchant/services/[id]
+├ ƒ /api/merchant/stripe
+├ ƒ /api/public/bookings
+├ ƒ /api/public/bookings/[orderNumber]
+├ ƒ /api/public/device-brands
+├ ƒ /api/public/device-categories
+├ ƒ /api/public/device-models
+├ ƒ /api/public/merchants
+├ ƒ /api/public/merchants/[id]
+├ ƒ /api/public/merchants/[id]/services
+├ ƒ /api/public/products
+├ ƒ /api/public/repair-catalog
+├ ƒ /api/public/repair-flow-config
+├ ƒ /api/public/repair-types
+├ ƒ /api/public/repairs
+├ ƒ /api/public/reviews
+├ ƒ /api/public/search
+├ ƒ /api/public/stores
+├ ƒ /api/shop/stripe
+├ ƒ /blog
+├ ƒ /blog/[slug]
+├ ƒ /cart
+├ ƒ /categories/[slug]/products
+├ ƒ /checkout
+├ ƒ /collections/[category]
+├ ƒ /contact
+├ ƒ /deals
+├ ƒ /guides/[slug]
+├ ƒ /help/[topic]
+├ ƒ /info/[slug]
+├ ƒ /llms-full.txt
+├ ƒ /llms.txt
+├ ƒ /local/[slug]
+├ ƒ /markdown/[...path]
+├ ƒ /mcp
+├ ○ /merchant
+├ ƒ /merchant/bookings
+├ ƒ /merchant/change-password
+├ ƒ /merchant/checkin
+├ ƒ /merchant/dashboard
+├ ○ /merchant/login
+├ ƒ /merchant/products
+├ ƒ /merchant/products/catalog
+├ ƒ /merchant/reviews
+├ ƒ /merchant/sales
+├ ƒ /merchant/services
+├ ƒ /merchant/settings
+├ ƒ /merchant/workshop
+├ ƒ /openapi.json
+├ ƒ /order
+├ ƒ /pages/[slug]
+├ ƒ /pages/booking-a-repair
+├ ○ /pages/locations
+├ ○ /pages/repair-options
+├ ƒ /phones
+├ ƒ /products/[slug]
+├ ƒ /repair/book
+├ ƒ /repair/booking
+├ ƒ /repair/request
+├ ƒ /repair/search
+├ ƒ /repairs
+├ ƒ /repairs/[slug]
+├ ƒ /repairs/models/[brand]/[model]
+├ ƒ /repairs/models/[brand]/[model]/[fault]
+├ ƒ /repairs/preview
+├ ƒ /review/[orderNumber]
+├ ƒ /robots.txt
+├ ƒ /search
+├ ○ /shops
+├ ƒ /sitemap.xml
+├ ƒ /sitemaps/[file]
+├ ƒ /stores
+├ ƒ /stores/[id]
+├ ○ /students
+└ ƒ /trade-in
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

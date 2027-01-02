@@ -18,8 +18,8 @@
 | 单号 | 结果 | 证据与剩余条件 |
 |---|---|---|
 | R01 | 浏览器预约链路通过 | 最新回归 `artifacts/seo/r01-browser.log`：从故障页进入预约，确认 `mode=in_store`、`repairServiceId=18643`、`merchantId=1`，故障/门店均预选，page errors 为 0。截图 `artifacts/seo/r01-booking-chain.png`。 |
-| R02 | 临时 DB 生命周期与管理员编辑界面通过 | 编辑页 `src/app/admin/(protected)/seo/ReviewBatches.tsx`，鉴权 API `src/app/api/admin/seo/batches/[id]/route.ts`。`artifacts/seo/r02-lifecycle.log` 记录 batch→draft→score→编辑→重评分→sample→approve→release→revert。207 词初稿被闸门拦截；531/535 词人工 fixture 全规则通过。`artifacts/seo/r02-admin-ui-check.log` 记录测试专用 JWT 登录后从界面加载并保存重评分，最新 revision 6 通过。发布演练和 UI 编辑只在临时 DB，未用真实管理员账号或线上数据；没有生产发布。 |
-| R03 | 50 条候选表已刷新；不发布 | `artifacts/seo/r03-first-batch/review.csv`、`selection.json`、`manual-checklist.md`、`run.log`。当前源数据筛得 574 条三店有价候选，选取 50 条；发布保持关闭。等待 Sundrive/Cabra/Crumlin 核价签字、内容事实抽检、逐店预约核对和旧 URL 核验。上述事项由人工完成，我未替门店核价。 |
+| R02 | 管理员批次操作已补齐；当前版本类型检查和构建通过，完整 UI 生命周期需在有 SEO 表的隔离 DB 上重跑 | `src/app/admin/(protected)/seo/ReviewBatches.tsx` 有批次列表/创建、草稿编辑重评分、抽样、通过/驳回、发布和回退入口；`src/app/api/admin/seo/batches/route.ts` 与 `[id]/route.ts` 实现相应鉴权动作。发布同时要求 `SEO_RELEASE_ENABLED=true`、抽样、所有质量检查通过、抽样审核无驳回和 14 天间隔；详情页发布后读 live revision 正文/FAQ。CLI 发布也加同一环境开关。构建日志 `artifacts/seo/r03-admin-build.log`；旧版临时 DB 生命周期证据在 `artifacts/seo/r02-lifecycle.log`。这个执行环境没有可写本地 PG：Docker daemon 不可用，PostgreSQL `initdb` 被系统拒绝创建 SysV shared memory；生产库没有 SeoPage 表，所以没有对线上进行写验证。规则初稿未过 350 词时明确要求人工编辑，编辑后重评分，不绕过闸门。 |
+| R03 | 原清单 50 个预览页可打开；报价与预约字段逐条通过；不发布 | 本机 `/repairs/preview` 实际显示的 50 个 ID 与 `artifacts/seo/r03-first-batch/selection.json` 完全一致，50 个详情页 HTTP 可打开；逐页对照公共维修 API 的 150 个门店报价，150/150 金额一致；150 个预约 URL 都携带对应 `mode=in_store`、service ID 和 store ID。结果 `artifacts/seo/r03-preview-acceptance.json`；截图 `artifacts/seo/r03-preview-list.png`、`r03-preview-detail.png`。预览 noindex，发布开关关闭。门店核价签字、内容事实抽检仍需人工确认，未替门店核价。 |
 
 ## A01、C01、A02、C02、M01
 
@@ -33,7 +33,7 @@
 
 ## 最终本地检查与外部阻塞
 
-- `npx tsc --noEmit --incremental false` 通过；`npm run build` 通过，输出见 `artifacts/seo/latest-build.log`。
+- 本轮 `npx tsc --noEmit` 通过；`npm run build` 通过。50 页浏览器与报价/预约字段核验见 R03 证据文件。
 - R2 上传代码在 `scripts/seo/upload-r2.ts`，权限约定在 `docs/seo-artifact-storage.md`。上传仍因缺 Cloudflare R2 account/key/secret/bucket 配置而阻塞；证据 `artifacts/seo/r2-upload-attempt.log`。未把密钥写入仓库。
 - 当前工作树存在大量既存未提交文件。没有把混杂改动推到 main，也没有部署 Cloud Run。要实际执行 SEO GitHub CI 和生产 discovery 上线，需先把 SEO 变更安全拆分进独立提交/PR；生产 migration 还需迁移基线与备份恢复确认。
 - Public API 使用进程内 60 次/分钟限流，只适合作为应用层基础保护；生产需在 Cloudflare/网关侧配置跨实例限流后再对外大规模开放。未核实的 canonical 域名不由本次接口 fallback 猜测，OpenAPI 和发现文件用相对地址。IndexNow 密钥与 R2 密钥都不在代码库。

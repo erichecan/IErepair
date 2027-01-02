@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2027-01-01",
+  "origin": "http://localhost:3490",
+  "previewPath": "/repairs/preview",
+  "selection": "artifacts/seo/r03-first-batch/selection.json",
+  "candidatePages": 50,
+  "renderedPreviewLinks": 50,
+  "renderedIdsExactlyMatchR03Selection": true,
+  "detailPagesOpenedByHttp": 50,
+  "storeQuotesComparedAgainstPublicRepairApi": 150,
+  "quoteComparisonsPassed": 150,
+  "bookingLinksChecked": 150,
+  "bookingLinksCarryModeRepairServiceAndStore": true,
+  "releaseEnabled": false,
+  "screenshots": [
+    "artifacts/seo/r03-preview-list.png",
+    "artifacts/seo/r03-preview-detail.png"
+  ],
+  "sample": {
+    "serviceId": 18343,
+    "path": "/repairs/models/nintendo/nintendo-switch-2597/lcd-replacement-18343",
+    "offers": [
+      { "store": "Tictech Cabra", "storeId": 1, "priceCents": 12000 },
+      { "store": "Tictech Sundrive", "storeId": 3, "priceCents": 12000 },
+      { "store": "TICTECH Crumlin", "storeId": 4, "priceCents": 12000 }
+    ],
+    "bookingUrlPattern": "/repair/booking?mode=in_store&repairServiceId=18343&merchantId={1,3,4}"
+  },
+  "browser": "Local Ego browser; Playwright Chromium could not start because macOS sandbox denied Mach rendezvous"
+}

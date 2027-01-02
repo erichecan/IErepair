@@ -67,6 +67,7 @@ async function main() {
   }
 
   if (command === "release") {
+    if (process.env.SEO_RELEASE_ENABLED !== "true") throw new Error("Release blocked: set SEO_RELEASE_ENABLED=true only for an explicitly approved deployment");
     const reviewer = args.find((arg) => arg.startsWith("--reviewer="))?.slice(11);
     if (!reviewer) throw new Error("Pass --reviewer=<name>");
     const items = await prisma.seoBatchItem.findMany({ where: { batchId }, include: { page: true } });
