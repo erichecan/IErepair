@@ -15,6 +15,52 @@ const accessoryGroups = [
   { title: "Computer Accessories", categories: ["Bags", "Camera Accessories"] },
 ];
 
+type FamilyMenuGroup = { title: string; links: ReadonlyArray<readonly [string, string]> };
+type ProductFamilyMenuConfig = {
+  label: string;
+  href: string;
+  symbol: string;
+  categorySlugs: string[];
+  groups: FamilyMenuGroup[];
+};
+
+const productFamilyMenus: ProductFamilyMenuConfig[] = [
+  {
+    label: "Phones",
+    href: "/phones",
+    symbol: "▯",
+    categorySlugs: ["phones", "new-phones", "smartphones"],
+    groups: [
+      { title: "Browse phones", links: [["All phones", "/phones"], ["New phones", "/phones?condition=new"], ["Refurbished phones", "/phones?condition=refurbished"]] },
+      { title: "Repair", links: [["Phone repairs", "/repairs"], ["Book a repair", "/repair/book"]] },
+      { title: "Support", links: [["Warranty support", "/info/warranty"]] },
+      { title: "Visit us", links: [["Find a local shop", "/stores"]] },
+    ],
+  },
+  {
+    label: "Tablets",
+    href: "/collections/tablets",
+    symbol: "▱",
+    categorySlugs: ["tablets", "ipad", "android-tablets"],
+    groups: [
+      { title: "Browse tablets", links: [["All tablets", "/collections/tablets"]] },
+      { title: "Repair", links: [["Tablet repairs", "/repairs"], ["Book a repair", "/repair/book"]] },
+      { title: "Visit us", links: [["Find a local shop", "/stores"]] },
+    ],
+  },
+  {
+    label: "Laptops",
+    href: "/collections/laptops",
+    symbol: "▱",
+    categorySlugs: ["laptops", "macbooks", "computers"],
+    groups: [
+      { title: "Browse laptops", links: [["All laptops", "/collections/laptops"]] },
+      { title: "Repair", links: [["Laptop repairs", "/repairs"], ["Book a repair", "/repair/book"]] },
+      { title: "Visit us", links: [["Find a local shop", "/stores"]] },
+    ],
+  },
+];
+
 function categoryHref(category: string) {
   return `/accessories?category=${encodeURIComponent(category)}`;
 }
@@ -71,6 +117,52 @@ function CategoryMenu({
   );
 }
 
+function ProductFamilyMenu({
+  label,
+  href,
+  symbol,
+  count,
+  groups,
+}: {
+  label: string;
+  href: string;
+  symbol: string;
+  count: number;
+  groups: ReadonlyArray<FamilyMenuGroup>;
+}) {
+  return (
+    <div className="retail-menu-entry has-mega">
+      <Link className="retail-menu-link" href={href}>{label}</Link>
+      <details className="retail-menu-disclosure">
+        <summary aria-label={`Show ${label} links`}><span aria-hidden="true">⌄</span></summary>
+      </details>
+      <div className="mega-panel family-mega" role="group" aria-label={`${label} menu`}>
+        <aside className="mega-featured">
+          <p>Most wanted</p>
+          <div className="mega-family-card">
+            <span className="mega-family-symbol" aria-hidden="true">{symbol}</span>
+            <b>{label}</b>
+            <small>{count} products currently listed</small>
+            <Link href={href}>Browse {label.toLowerCase()} ›</Link>
+          </div>
+        </aside>
+        <div className="mega-category-columns">
+          {groups.map((group) => (
+            <section className="mega-category-group" key={group.title}>
+              <b className="mega-category-title">{group.title}</b>
+              {group.links.map(([text, target]) => <Link href={target} key={text}>{text}</Link>)}
+            </section>
+          ))}
+        </div>
+        <div className="mega-footer">
+          <span>Browse the current listings or visit a local shop.</span>
+          <Link href={href}>View all {label.toLowerCase()} →</Link>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 function SearchIcon() {
   return <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6" /><path d="m16 16 5 5" /></svg>;
 }
@@ -110,9 +202,16 @@ export default async function ShopNav() {
           </Link>
 
           <nav className="retail-main-nav" aria-label="Main navigation">
-            <MenuTrigger label="Phones" href="/phones" />
-            <MenuTrigger label="Tablets" href="/collections/tablets" />
-            <MenuTrigger label="Laptops" href="/collections/laptops" />
+            {productFamilyMenus.map((menu) => (
+              <ProductFamilyMenu
+                key={menu.label}
+                label={menu.label}
+                href={menu.href}
+                symbol={menu.symbol}
+                count={products.filter((product) => menu.categorySlugs.some((slug) => slug === product.categorySlug)).length}
+                groups={menu.groups}
+              />
+            ))}
             <div className="retail-menu-entry has-mega">
               <Link className="retail-menu-link" href="/accessories">Accessories</Link>
               <details className="retail-menu-disclosure">
@@ -135,9 +234,14 @@ export default async function ShopNav() {
             <summary aria-label="Open or close menu"><span aria-hidden="true" /></summary>
             <div className="mobile-menu-panel">
               <b>Menu</b>
-              <Link href="/phones">Phones</Link>
-              <Link href="/collections/tablets">Tablets</Link>
-              <Link href="/collections/laptops">Laptops</Link>
+              {productFamilyMenus.map((menu) => (
+                <details key={menu.label}>
+                  <summary>{menu.label}</summary>
+                  <div>
+                    {menu.groups.flatMap((group) => group.links).map(([text, target]) => <Link key={`${menu.label}-${text}`} href={target}>{text}</Link>)}
+                  </div>
+                </details>
+              ))}
               <details><summary>Accessories</summary><div>{products.map((product) => product.category).filter((name, index, names) => names.indexOf(name) === index).map((name) => <Link key={name} href={categoryHref(name)}>{name}</Link>)}</div></details>
               <Link href="/repairs">Repair</Link>
               <Link href="/stores">Stores</Link>
